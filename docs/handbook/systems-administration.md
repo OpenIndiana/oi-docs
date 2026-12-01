@@ -484,7 +484,6 @@ pkg [options] command [cmd_options] [operands]
   |-------------------|-------------|---------------|----------------------------------------------------------|
   | `help`            |             |               | list all commands                                        |
   |                   |             | *command*     | command usage                                            |
-  |                   |             |               |                                                          |
   | `publisher`       |             |               | list package repositories (known as _publisher_ on OI)   |
   |                   |             | *a_publisher* | list details on *a_publisher*                    |
   | `set-publisher`   |             |               | add a publisher                                          |
@@ -492,7 +491,6 @@ pkg [options] command [cmd_options] [operands]
   | `refresh`         |             |               | update local package catalogue with new packages         |
   | `update`          |             |               | update all packages to the latest versions               |
   |                   |             | *a_package*   | only update *a_package* to the latest version            |
-  |                   |             |               |                                                          |
   | `list`            |             |               | list packages installed on the system                    |
   |                   | `-a`        |               | also list non-installed packages from publishers         |
   | `contents`        |             |               | list files in a package installed on the system          |
@@ -502,7 +500,6 @@ pkg [options] command [cmd_options] [operands]
   |                   | `-r`        | *a_package*   | get information on a remote package                      |
   | `search`          |             |               | **search for a package on the system**                   |
   |                   | `-r`        |               | **search for a package not on the system**               |
-  |                   |             |               |                                                          |
   | `install`         |             | *a_package*   | install *a_package* onto the current boot environment    |
   |                   | `--be-name` *name* | *a_package*| install on a new boot environment called *name*.The current be remains unchanged.|
   | `uninstall`       |             | *a_package*   | remove a package from the system                         |
