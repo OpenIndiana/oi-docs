@@ -150,7 +150,7 @@ the trash in the file manager, while dragging any file from the desktop or file 
 #### Workspaces
 
 Most modern OSes include the ability to create multiple virtual desktops or workspaces to keep your work organized.
-OpenIndiana is no different (and, in fact, has had this feature for several years even before Windows).
+OpenIndiana is no different (and, in fact, had this feature for several years before Windows).
 
 ### How can the desktop be modified?
 
@@ -219,7 +219,7 @@ different too.
 ## Setting Up hipster-encumbered
 
 In some situations, namely in multimedia ones, you may need software that deals with formats that might be covered by
-one or more patents. In OpenIndiana, this software won't be in the base repository, but instead a separate repository:
+one or more patents. In OpenIndiana, this software isn't in the base repository, but instead a separate repository:
 hipster-encumbered. If you need this repository, run the following commands below:
 
 ```bash
@@ -267,8 +267,7 @@ multimedia formats. To install Totem, run the command below in a terminal:
 $ sudo pkg install totem
 ```
 
-If you prefer to use VLC over Totem, such as for playing many more formats, run the following command in a terminal
-below:
+If you prefer to use VLC over Totem, such as for playing many more formats, run the following command in a terminal:
 
 ```bash
 $ sudo pkg install vlc
