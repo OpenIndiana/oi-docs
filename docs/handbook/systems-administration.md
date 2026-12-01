@@ -778,7 +778,7 @@ Linux). On OpenIndiana, we introduce a new way of managing services through the 
 abbreviated as *SMF*.
 
 Some applications may require some kind of daemon running on the system in order to function properly; similarly, they
-may be the application providing this daemon themselves. As applicaitons get more complex, these daemons may depend on
+may be the application providing this daemon themselves. As applications get more complex, these daemons may depend on
 other daemons. It may also be desirable to start some of these daemons in parallel for improved system startup times as
 well. Furthermore, a system administrator may want to manage groups of these daemons. For example, a system
 administrator may want to group certain services responsible for a graphical environment together. By grouping them,
@@ -1040,7 +1040,7 @@ $ svcs -xv
 ```
 
 This command lists all services that are either enabled but not running or preventing another service from running. In
-it's output, for each service, you will find a reason for the service's current state and some other helpful resources
+its output, for each service, you will find a reason for the service's current state and some other helpful resources
 that may help you during troubleshooting.
 
 Usually, this command should contain enough information to resolve your issue. If your issue is still not resolved,
@@ -1743,7 +1743,7 @@ home no matter your background.
 At the moment, bhyve is the preferred virtualization solution in OpenIndiana. You will find out why in the system
 requirements, but there are plenty of other valid reasons too.
 
-For easily virtualization, OpenIndiana also has VirtualBox available for installation.
+For easy virtualization, OpenIndiana also has VirtualBox available for installation.
 
 ### System Requirements
 
