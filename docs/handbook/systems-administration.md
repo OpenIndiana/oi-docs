@@ -873,11 +873,8 @@ command.
 | `L [service]`  | Display the log file associated with `service` |
 | `o column,...` | Display only the columns listed in *columns*   |
 | `p [service]`  | processes associated with service              |
+| `x`            | Explain services enabled but not running       |
 | `x [service]`  | Explain the given service's current state      |
-|                | Without specifying `service`, this explains    |
-|                | state of all services that are enabled but not |
-|                | running or are enabled but are preventing      |
-|                | another service from running.                  |
 | `v`            | Verbose mode                                   |
 | `z [zone]`     | Display services in `zone`                     |
 | `Z`            | Operate on all zones (global zone only).       |
@@ -942,34 +939,29 @@ along with managing milestones and setting the default boot milestone.
 
 Use this command to change the status of a service: enable, disable, etc.
 
- | **Options** | **Purpose**                           |
- |-------------|---------------------------------------|
- | `S [state]` | Operate on all services in the given  |
- |             | state `[state]`.                      |
- | `v`         | Verbose mode                          |
- | `z [zone]`  | Operate on zone `[zone]`              |
- | `Z`         | Operate on all zones. Only available  |
- |             | in the global zone.                   |
+ | **Options** | **Purpose**                                  |
+ |-------------|----------------------------------------------|
+ | `S [state]` | Operate on all services in the given `state` |
+ | `v`         | Verbose mode                                 |
+ | `z [zone]`  | Operate on zone `zone`                       |
+ | `Z`         | Operate on all zones (global zone only)      |
 
 
 
- | **Subcommand** | **Subcommand option** | **Purpose**                                      |
- |----------------|--------------|-----------------------------------------------------------|
- | `enable`       |              | Enable `service`.                                         |
- |                | `r`          | Enable `service` and recursively enable its dependencies  |
- |                | `t`          | Enable `service` temporarily until the next reboot.       |
- | `disable`      |              | Disable `service`                                         |
- |                | `c`          | Add a comment explaining why the service was disabled.    |
- |                |              | This comment can be viewed by `svcs`.                     |
- |                | `t`          | Disable the service temporarily until the next reboot.    |
- | `restart`      |              | Restart `service`                                       |
- | `refresh`      |              | Re-read service configuration, so                       |
- |                |              | any configuration changes will take effect after a service `restart` |
- | `clear`        |              | Clear's the service's current state. If the service was   |
- |                |              | was in a *maintenace* state, it is marked as repaired. If |
- |                |              | it was in a *degraded* state, SMF will attempt to bring   |
- |                |              | the service back online.                                  |
+ | **Subcommand** | **Subcommand option** | **Purpose**                                                                     |
+ |----------------|-----------------------|---------------------------------------------------------------------------------|
+ | `enable`       | (none)                | Enable `service`.                                                               |
+ |                | `r`                   | Enable `service` and recursively enable its dependencies                        |
+ |                | `t`                   | Enable `service` temporarily until the next reboot.                             |
+ | `disable`      | (none)                | Disable `service`                                                               |
+ |                | `c`                   | Add a comment explaining why the service was disabled.                          |
+ |                | `t`                   | Disable the service temporarily until the next reboot.                          |
+ | `restart`      |                       | Restart `service`                                                               |
+ | `refresh`      |                       | Update service configuration. Some changes take effect after a service restart. |
+ | `clear`        |                       | Clear's the service's current state.                                            |
 
+When clearing a state, if the service was in a *maintenace* state, it is marked as repaired. If it was in a *degraded*
+state, SMF will attempt to bring the service back online.
 
 ##### Examples
 
@@ -998,7 +990,7 @@ For more information, please consult the [svccfg(8) manual page](https://illumos
 | **options** | **purpose**                           |
 |-------------|---------------------------------------|
 | `v`         | Verbose output                        |
-| `z [zone]`  | Operate on zone `zone`. |
+| `z [zone]`  | Operate on zone `zone`.               |
 
 
 #### svcprop
@@ -1009,7 +1001,7 @@ It can also be used to validate the existence of a property.
 
 | **options** | **purpose**                           |
 |-------------|---------------------------------------|
-| `[service]`   | display all properties of `service`   |
+| `[service]` | display all properties of `service`   |
 | `v`         | verbose                               |
 | `z [zone]`  | command applies to the zone specified |
 
