@@ -89,7 +89,7 @@ To list processes on the system, run the following command:
 $ prstat
 ```
 
-To list the total ree disk space on the root partition in a human-readable format, run the following command:
+To list the total free disk space on the root partition in a human-readable format, run the following command:
 
 ```bash
 $ df -h /
