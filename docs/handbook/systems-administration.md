@@ -838,7 +838,7 @@ stop, or otherwise perform any administrative actions on any services in this st
  | [svcadm(7)](https://illumos.org/man/7/scvadm)     | Manage services (enable/disable, ...)                 |
  | [svccfg(8)](https://illumos.org/man/8//svccfg)    | Configure services                                    |
  | [svcprop(1)](https://illumos.org/man/1/svcprop)   | Display service configuration properties              |
- | [inetadm(8)](https://illumos.org/man/8/inetadm)   | Manage services managed by `inetd` (internet services |
+ | [inetadm(8)](https://illumos.org/man/8/inetadm)   | Manage services managed by `inetd` (internet services)|
  | [inetconv(8)](https://illumos.org/man/8/inetconv) | Convert `inetd` services to smf services              |
 
 Use of the SMF commands require the correct privileges. Below are the necessary RBAC profiles a user must have in order
