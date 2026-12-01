@@ -261,7 +261,7 @@ OpenIndiana ships with multiple video players available for installation, includ
 installed by default, so it is up to you to install a video player of your choice.
 
 Totem is a simple, solid video player. It doesn't have as many features compared to VLC, but it supports common
-multimedia formats. To install Toem, run the following command in a terminal below:
+multimedia formats. To install Totem, run the command below in a terminal:
 
 ```bash
 $ sudo pkg install totem
