@@ -1753,7 +1753,7 @@ you want to use.
 
 If using KVM, you **must** have an Intel CPU with EPT support. Most modern Intel CPUs will have EPT, but older ones,
 such as the Core2 Duo and Core2 Quad line of CPUs, don't. To check if your CPU supports EPT, visit
-https://www.intel.com/content/www/us/en/ark.html#@Processors to look up your CPU's features.
+<https://www.intel.com/content/www/us/en/ark.html#@Processors> to look up your CPU's features.
 
 Unfortunately, AMD CPUs are completely unsupported with KVM in OpenIndiana. You must use bhyve if you do not have an
 Intel CPU.
