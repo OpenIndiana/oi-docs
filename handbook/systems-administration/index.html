@@ -1249,12 +1249,32 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#service-management-facility" class="md-nav__link">
-    Service Management Facility
+  <a href="#service-management-facility-smf" class="md-nav__link">
+    Service Management Facility (SMF)
   </a>
   
-    <nav class="md-nav" aria-label="Service Management Facility">
+    <nav class="md-nav" aria-label="Service Management Facility (SMF)">
       <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#services" class="md-nav__link">
+    Services
+  </a>
+  
+    <nav class="md-nav" aria-label="Services">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#states" class="md-nav__link">
+    States
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
         
           <li class="md-nav__item">
   <a href="#smf-basic-commands" class="md-nav__link">
@@ -1366,8 +1386,8 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#corrupt-service-configuration-revert-to-an-old-configuration" class="md-nav__link">
-    Corrupt Service Configuration: Revert to an Old Configuration
+  <a href="#revert-to-an-older-service-configuration" class="md-nav__link">
+    Revert To An Older Service Configuration
   </a>
   
 </li>
@@ -1657,8 +1677,29 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#openindiana-as-a-virtualization-host-server" class="md-nav__link">
-    OpenIndiana as a virtualization host server
+  <a href="#system-requirements" class="md-nav__link">
+    System Requirements
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#using-kvm" class="md-nav__link">
+    Using KVM
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#using-bhyve" class="md-nav__link">
+    Using bhyve
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#using-virtualbox" class="md-nav__link">
+    Using VirtualBox
   </a>
   
 </li>
@@ -3119,12 +3160,32 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#service-management-facility" class="md-nav__link">
-    Service Management Facility
+  <a href="#service-management-facility-smf" class="md-nav__link">
+    Service Management Facility (SMF)
   </a>
   
-    <nav class="md-nav" aria-label="Service Management Facility">
+    <nav class="md-nav" aria-label="Service Management Facility (SMF)">
       <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#services" class="md-nav__link">
+    Services
+  </a>
+  
+    <nav class="md-nav" aria-label="Services">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#states" class="md-nav__link">
+    States
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
         
           <li class="md-nav__item">
   <a href="#smf-basic-commands" class="md-nav__link">
@@ -3236,8 +3297,8 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#corrupt-service-configuration-revert-to-an-old-configuration" class="md-nav__link">
-    Corrupt Service Configuration: Revert to an Old Configuration
+  <a href="#revert-to-an-older-service-configuration" class="md-nav__link">
+    Revert To An Older Service Configuration
   </a>
   
 </li>
@@ -3527,8 +3588,29 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#openindiana-as-a-virtualization-host-server" class="md-nav__link">
-    OpenIndiana as a virtualization host server
+  <a href="#system-requirements" class="md-nav__link">
+    System Requirements
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#using-kvm" class="md-nav__link">
+    Using KVM
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#using-bhyve" class="md-nav__link">
+    Using bhyve
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#using-virtualbox" class="md-nav__link">
+    Using VirtualBox
   </a>
   
 </li>
@@ -4253,12 +4335,6 @@ An IPS software package consists of files, directories, links and dependencies t
 <td>command usage</td>
 </tr>
 <tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
 <td><code>publisher</code></td>
 <td></td>
 <td></td>
@@ -4299,12 +4375,6 @@ An IPS software package consists of files, directories, links and dependencies t
 <td></td>
 <td><em>a_package</em></td>
 <td>only update <em>a_package</em> to the latest version</td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
 </tr>
 <tr>
 <td><code>list</code></td>
@@ -4359,12 +4429,6 @@ An IPS software package consists of files, directories, links and dependencies t
 <td><code>-r</code></td>
 <td></td>
 <td><strong>search for a package not on the system</strong></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
 </tr>
 <tr>
 <td><code>install</code></td>
@@ -4641,23 +4705,23 @@ all packages will be updated to the latest revision:</p>
 with newer hardware that illumos may have added
 support for, but the above command should suffice
 for existing installations.</p>
-<h2 id="service-management-facility">Service Management Facility</h2>
-<p>Services are an extension to processes.
-The administration of services is carried out on OpenIndian using <em>Service Management Facility</em>, commonly known as <em>SMF</em>.</p>
-<p>As application become more complex, their demands on system resources and peripheral resource increase.
-Modern applications often require more resource to provide more services.
-Resources such as an internet connection, a web server running in the background, a databank up and running in an appropriate state or mode of operation are increasingly found to be the prerequisite of modern applications.
-Although the application may provide users with a single service, the application might require many processes before it can itself run.</p>
-<p>To provide some system functionality, more than one process is required and some of these processes might depend on other processes.
-A modern application that provides some functionality might require a group of interrelated processes.
-We would like to start, stop, analyse, diagnose, in other words, manage the group as a single unit.
-We refer to such a unit as a <em>service</em> and the mechanism of providing this on OpenIndiana as <em>Service Management Facility</em>.</p>
-<p>SMF was originally developed to improve limitations of the old startup mechanism of the Solaris operating system using scripts known as <code>init.d</code>.</p>
+<h2 id="service-management-facility-smf">Service Management Facility (SMF)</h2>
+<p>Most systems administrators will expect either a traditional System V-style service management (on BSD) or systemd (on
+Linux). On OpenIndiana, we introduce a new way of managing services through the <em>Service Management Facility</em>, commonly
+abbreviated as <em>SMF</em>.</p>
+<p>Some applications may require some kind of daemon running on the system in order to function properly; similarly, they
+may be the application providing this daemon themselves. As applications get more complex, these daemons may depend on
+other daemons. It may also be desirable to start some of these daemons in parallel for improved system startup times as
+well. Furthermore, a system administrator may want to manage groups of these daemons. For example, a system
+administrator may want to group certain services responsible for a graphical environment together. By grouping them,
+the system admininstrator can easily manage all these daemons at once, along with providing a state the system can
+reach at startup. Ultimately, the System V approach falls short of delivering these complex features that are
+fundamental to a modern system, and this is why SMF was introduced.</p>
 <table>
 <thead>
 <tr>
-<th><strong>Service Management Framework on OI</strong></th>
-<th><strong>Purpose</strong></th>
+<th><strong>Manpage</strong></th>
+<th><strong>Description</strong></th>
 </tr>
 </thead>
 <tbody>
@@ -4667,19 +4731,38 @@ We refer to such a unit as a <em>service</em> and the mechanism of providing thi
 </tr>
 </tbody>
 </table>
+<h3 id="services">Services</h3>
 <p>A service is a definition of how a service should be started while a service instance is a precise configuration.
-Some services can have multiple instances whereas others are defined to be a singleton.</p>
-<p>Each service instance can be identified by a FMRI which uniquely defines each instance, which is why the SMF commands use FMRIs to identify services.
-A SMF FMRI is composed of three sections, the sections are delimited by a colon:</p>
+Some services can have multiple instances whereas others are defined to be a singleton. Services may have one or more
+dependent services, or <em>dependencies</em>.</p>
+<p>Each service instance can be identified by a <em>Fault Manage Resource Identifier</em> (FMRI) which uniquely defines each
+instance. An SMF FMRI is composed of three sections and are delimited by a colon:</p>
 <div class="language-bash highlight"><pre><span></span><code><span id="__span-35-1"><a id="__codelineno-35-1" name="__codelineno-35-1" href="#__codelineno-35-1"></a><span class="w">    </span>service<span class="w"> </span>resource:service<span class="w"> </span>name:service<span class="w"> </span>instance
 </span></code></pre></div>
-<p>FMRIs are found in various areas: software packages, ZFS, etc., and the first part denotes this area or <em>scheme</em>.
-For software packages the scheme is  <code>pkg:</code>, while for services the scheme is <code>svc</code>.</p>
-<p>Many commands use the FMRI to identify service instances, but it is not the only way of specifying a service instance to the commands.
-In this manual, nomenclature is simplified as <code>[service]</code> as a unique identification of a service.</p>
+<p>Note that FMRIs are also found outside of SMF also; they can be found in pkg, ZFS, and others. FMRIs have different
+schemes, and this is determined by their application. For example, a pkg FMRI will have a scheme of <code>pkg:</code>. For SMF,
+FMRIs use the scheme <code>svc:</code>.</p>
+<p>SMF does not strictly require FMRIs. Often, you can use just the service name to to identify a service. For example,
+instead of using <code>svc:/application/graphical-login/lightdm:default</code> for managing LightDM, you can just use <code>lightdm</code>
+instead. Throughout this manual, we'll use the service name itself to keep things simple.</p>
 <ul>
 <li><a href="https://dlc.openindiana.org/docs/osol/20090715/IMGPACKAGESYS/html/index.html">Opensolaris documentation</a></li>
 </ul>
+<h4 id="states">States</h4>
+<p>A service has one of several states:</p>
+<ul>
+<li><strong>Uninitialized</strong>: The default state for all services.</li>
+<li><strong>Online</strong>: The service is enabled and running.</li>
+<li><strong>Offline</strong>: The service is enabled but is not currently running.</li>
+<li><strong>Disabled</strong>: The service is disabled and not running.</li>
+<li><strong>Degraded</strong>: The service is running, but is functioning in a limited capacity.</li>
+<li><strong>Maintenance</strong>: The service is enabled, but is not able to run.</li>
+<li><strong>Legacy Run</strong>: The service is not managed by SMF. Services in this state can only be observed.</li>
+</ul>
+<p>Any service in a maintenance state must be manually cleared via <code>svcadm clear</code>. This state is useful if you need to
+perform an administrative action and must prevent the service from running.</p>
+<p>Services in a legacy run state (or "legacy-run" as indicated in smf(7)) may be currently running. SMF cannot start,
+stop, or otherwise perform any administrative actions on any services in this state.</p>
 <h3 id="smf-basic-commands">SMF Basic Commands</h3>
 <table>
 <thead>
@@ -4691,32 +4774,32 @@ In this manual, nomenclature is simplified as <code>[service]</code> as a unique
 <tbody>
 <tr>
 <td><a href="https://illumos.org/man/8/mpstat">svcs(1)</a></td>
-<td>display information about services</td>
+<td>Display service information</td>
 </tr>
 <tr>
 <td><a href="https://illumos.org/man/7/scvadm">svcadm(7)</a></td>
-<td>manage services (enable/disable, ...)</td>
+<td>Manage services (enable/disable, ...)</td>
 </tr>
 <tr>
 <td><a href="https://illumos.org/man/8//svccfg">svccfg(8)</a></td>
-<td>configure services</td>
+<td>Configure services</td>
 </tr>
 <tr>
 <td><a href="https://illumos.org/man/1/svcprop">svcprop(1)</a></td>
-<td>display service configuration properties</td>
+<td>Display service configuration properties</td>
 </tr>
 <tr>
 <td><a href="https://illumos.org/man/8/inetadm">inetadm(8)</a></td>
-<td>initialise service managed by <code>inetd</code></td>
+<td>Manage services managed by <code>inetd</code> (internet services)</td>
 </tr>
 <tr>
 <td><a href="https://illumos.org/man/8/inetconv">inetconv(8)</a></td>
-<td>convert <code>inetd</code> service to smf services</td>
+<td>Convert <code>inetd</code> services to smf services</td>
 </tr>
 </tbody>
 </table>
-<p>Use of the SMF commands require relevant privileges.
-The following RBAC profiles can be made available to all a user to become a SMF administrator:</p>
+<p>Use of the SMF commands require the correct privileges. Below are the necessary RBAC profiles a user must have in order
+to run these commands:</p>
 <table>
 <thead>
 <tr>
@@ -4727,21 +4810,22 @@ The following RBAC profiles can be made available to all a user to become a SMF 
 <tbody>
 <tr>
 <td>Service Management</td>
-<td>manage services. A service manager can manipulate any service in any way</td>
+<td>Manage services. A service manager can manipulate any service in any way.</td>
 </tr>
 <tr>
 <td>Service Operator</td>
-<td>administer services. A service operator can enable or disable any service.</td>
+<td>Administer services. A service operator can enable or disable any service.</td>
 </tr>
 </tbody>
 </table>
-<p>Further details: <a href="https://illumos.org/man/7/smf_security">smf_security(7)</a></p>
+<p>For further details, please consult <a href="https://illumos.org/man/7/smf_security">smf_security(7)</a>.</p>
 <h4 id="svcs">svcs</h4>
-<p>This command is used to display services and their relevant status.
-It is also used to provide a list of services that depend on a service, and it can also display a list of services that a service requires to operate.</p>
-<p>All services generate log files and the location of a log file associated with a service can be obtained using this command.
-A list of processes requirred by a service can be displayed using this command.</p>
 <p><em>Usage</em>: <code>svcs [options] [FMRI]</code></p>
+<p>This command is used to display services and their relevant status. (Think <strong>s</strong>er<strong>v</strong>i<strong>c</strong>e <strong>s</strong>tatus). It is also
+used to provide a list of services that depend on a service, and it can also display a list of services that a service
+requires to operate. You can also find the location of log files belonging to a service with this command as well.</p>
+<p>All services generate log files and the location of a log file associated with a service can be obtained using this
+command.</p>
 <table>
 <thead>
 <tr>
@@ -4751,36 +4835,36 @@ A list of processes requirred by a service can be displayed using this command.<
 </thead>
 <tbody>
 <tr>
-<td></td>
-<td>enabled services</td>
+<td>(None)</td>
+<td>Display enabled services</td>
 </tr>
 <tr>
 <td><code>?</code></td>
-<td>detailed help</td>
+<td>Display detailed help</td>
 </tr>
 <tr>
 <td><code>a</code></td>
-<td>all services</td>
+<td>Show all services</td>
 </tr>
 <tr>
 <td><code>d [service]</code></td>
-<td>services that this service requires</td>
+<td>Display <code>service</code>'s dependencies</td>
 </tr>
 <tr>
 <td><code>D [service]</code></td>
-<td>services that require this service</td>
+<td>Display services dependent on <code>service</code></td>
 </tr>
 <tr>
 <td><code>l [service]</code></td>
-<td>verbose information on service</td>
+<td>Display all information about <code>service</code></td>
 </tr>
 <tr>
 <td><code>L [service]</code></td>
-<td>log file associated with service</td>
+<td>Display the log file associated with <code>service</code></td>
 </tr>
 <tr>
 <td><code>o column,...</code></td>
-<td>various information as defined by <em>columns</em></td>
+<td>Display only the columns listed in <em>columns</em></td>
 </tr>
 <tr>
 <td><code>p [service]</code></td>
@@ -4788,19 +4872,23 @@ A list of processes requirred by a service can be displayed using this command.<
 </tr>
 <tr>
 <td><code>x</code></td>
-<td>details on services that are enabled but not running or prevent other services</td>
+<td>Explain services enabled but not running</td>
 </tr>
 <tr>
-<td></td>
-<td>from running</td>
+<td><code>x [service]</code></td>
+<td>Explain the given service's current state</td>
 </tr>
 <tr>
 <td><code>v</code></td>
-<td>more verbose output for some options</td>
+<td>Verbose mode</td>
 </tr>
 <tr>
 <td><code>z [zone]</code></td>
-<td>services in <code>zone</code></td>
+<td>Display services in <code>zone</code></td>
+</tr>
+<tr>
+<td><code>Z</code></td>
+<td>Operate on all zones (global zone only).</td>
 </tr>
 </tbody>
 </table>
@@ -4817,9 +4905,9 @@ A list of processes requirred by a service can be displayed using this command.<
 </ul>
 <h5 id="examples_1">Examples</h5>
 <p><strong>List services and their status</strong></p>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-36-1"><a id="__codelineno-36-1" name="__codelineno-36-1" href="#__codelineno-36-1"></a><span class="w">    </span>svcs
-</span><span id="__span-36-2"><a id="__codelineno-36-2" name="__codelineno-36-2" href="#__codelineno-36-2"></a><span class="w">    </span>svcs<span class="w"> </span>-a
-</span><span id="__span-36-3"><a id="__codelineno-36-3" name="__codelineno-36-3" href="#__codelineno-36-3"></a><span class="w">    </span>svcs<span class="w"> </span>-o<span class="w"> </span>svc,state,desc
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-36-1"><a id="__codelineno-36-1" name="__codelineno-36-1" href="#__codelineno-36-1"></a><span class="w">    </span>svcs<span class="w">                    </span><span class="c1"># Show currently enabled services</span>
+</span><span id="__span-36-2"><a id="__codelineno-36-2" name="__codelineno-36-2" href="#__codelineno-36-2"></a><span class="w">    </span>svcs<span class="w"> </span>-a<span class="w">                 </span><span class="c1"># Show all services, including disabled ones</span>
+</span><span id="__span-36-3"><a id="__codelineno-36-3" name="__codelineno-36-3" href="#__codelineno-36-3"></a><span class="w">    </span>svcs<span class="w"> </span>-o<span class="w"> </span>svc,state,desc<span class="w">  </span><span class="c1"># Show only each enabled service, its state, and its description</span>
 </span></code></pre></div>
 <p><strong>Get printer information</strong></p>
 <div class="language-bash highlight"><pre><span></span><code><span id="__span-37-1"><a id="__codelineno-37-1" name="__codelineno-37-1" href="#__codelineno-37-1"></a><span class="w">    </span>&gt;<span class="w"> </span>svcs<span class="w"> </span>-o<span class="w"> </span>svcs,desc<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-i<span class="w"> </span>print
@@ -4851,107 +4939,94 @@ A list of processes requirred by a service can be displayed using this command.<
 </span><span id="__span-37-27"><a id="__codelineno-37-27" name="__codelineno-37-27" href="#__codelineno-37-27"></a><span class="w">    </span>dependency<span class="w">   </span>optional_all/error<span class="w"> </span>svc:/milestone/network<span class="w"> </span><span class="o">(</span>online<span class="o">)</span>
 </span></code></pre></div>
 <h4 id="svcadm">svcadm</h4>
-<p>Use this command to change the status of a service: enable, disable, etc.</p>
 <p><em>Usage</em>: <code>svcadm [options] [subcommand] [subcommand options] [service]</code></p>
+<p>This command allows you to change the state of a service. Common operations include enabling and disabling services,
+along with managing milestones and setting the default boot milestone.</p>
+<p>Use this command to change the status of a service: enable, disable, etc.</p>
 <table>
 <thead>
 <tr>
-<th><strong>options</strong></th>
-<th><strong>purpose</strong></th>
+<th><strong>Options</strong></th>
+<th><strong>Purpose</strong></th>
 </tr>
 </thead>
 <tbody>
 <tr>
+<td><code>S [state]</code></td>
+<td>Operate on all services in the given <code>state</code></td>
+</tr>
+<tr>
 <td><code>v</code></td>
-<td>verbose</td>
+<td>Verbose mode</td>
 </tr>
 <tr>
 <td><code>z [zone]</code></td>
-<td>command applies to the zone specified</td>
+<td>Operate on zone <code>zone</code></td>
+</tr>
+<tr>
+<td><code>Z</code></td>
+<td>Operate on all zones (global zone only)</td>
 </tr>
 </tbody>
 </table>
 <table>
 <thead>
 <tr>
-<th><strong>subsommand</strong></th>
-<th><strong>subcommand option</strong></th>
+<th><strong>Subcommand</strong></th>
+<th><strong>Subcommand option</strong></th>
 <th><strong>Purpose</strong></th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td><code>enable</code></td>
-<td></td>
-<td>enable <code>service</code> to <code>online</code> state</td>
+<td>(none)</td>
+<td>Enable <code>service</code>.</td>
 </tr>
 <tr>
 <td></td>
 <td><code>r</code></td>
-<td>enable <code>service</code>, but also recursively enable its dependencies</td>
+<td>Enable <code>service</code> and recursively enable its dependencies</td>
 </tr>
 <tr>
 <td></td>
 <td><code>t</code></td>
-<td>enabling a service as persistent, even after rebooting.</td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td>This option enables the service <em>only temporarily</em> until the next</td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td>system boot</td>
+<td>Enable <code>service</code> temporarily until the next reboot.</td>
 </tr>
 <tr>
 <td><code>disable</code></td>
-<td></td>
-<td>disable <code>service</code>  to <code>offline</code> state</td>
+<td>(none)</td>
+<td>Disable <code>service</code></td>
 </tr>
 <tr>
 <td></td>
 <td><code>c</code></td>
-<td>add a comment which can be viewed by <code>svcs</code></td>
+<td>Add a comment explaining why the service was disabled.</td>
 </tr>
 <tr>
 <td></td>
 <td><code>t</code></td>
-<td>disable service <em>temporarily</em>. The service will be enabled on ensuing boots</td>
+<td>Disable the service temporarily until the next reboot.</td>
 </tr>
 <tr>
 <td><code>restart</code></td>
 <td></td>
-<td>restart <code>service</code></td>
+<td>Restart <code>service</code></td>
 </tr>
 <tr>
 <td><code>refresh</code></td>
 <td></td>
-<td>re-read service configuration, so</td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td>any configuration changes will take effect after a service <code>restart</code></td>
+<td>Update service configuration. Some changes take effect after a service restart.</td>
 </tr>
 <tr>
 <td><code>clear</code></td>
 <td></td>
-<td>for a service in a <em>maintenance</em> state, signal the</td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td>service as repaired.</td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td>for a service in a <em>degraded</em> state, attempt to bring the service online</td>
+<td>Clear's the service's current state.</td>
 </tr>
 </tbody>
 </table>
+<p>When clearing a state, if the service was in a <em>maintenace</em> state, it is marked as repaired. If it was in a <em>degraded</em>
+state, SMF will attempt to bring the service back online.</p>
 <h5 id="examples_2">Examples</h5>
 <p><strong>Restart a service</strong></p>
 <div class="language-bash highlight"><pre><span></span><code><span id="__span-38-1"><a id="__codelineno-38-1" name="__codelineno-38-1" href="#__codelineno-38-1"></a><span class="w">    </span>$<span class="w"> </span>date
@@ -4963,8 +5038,28 @@ A list of processes requirred by a service can be displayed using this command.<
 <p>First, we check the system time which is 3:26:30 PM.
 We then restart the CUPS printer scheduler, then check the status of the service using <code>-l</code> and extract the service property <code>stat_time</code> to obtain the time at which the service became online.</p>
 <h4 id="svccfg">svccfg</h4>
-<p>This command is used to manage service configurations.</p>
-<p><em>Usage</em>: <code>svccfg [options] -s [FMRI]</code></p>
+<p><em>Usage</em>: <code>svccfg [options] -s [FMRI] [subcommand] [args...]</code></p>
+<p>This command is used to manage service configurations. If no subcommand is specified, then you are dropped into a
+shell-like interface where you can execute multiple subcommands without having to execute svccfg several times.</p>
+<p>For more information, please consult the <a href="https://illumos.org/man/8/svccfg">svccfg(8) manual page</a>.</p>
+<table>
+<thead>
+<tr>
+<th><strong>options</strong></th>
+<th><strong>purpose</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>v</code></td>
+<td>Verbose output</td>
+</tr>
+<tr>
+<td><code>z [zone]</code></td>
+<td>Operate on zone <code>zone</code>.</td>
+</tr>
+</tbody>
+</table>
 <h4 id="svcprop">svcprop</h4>
 <p>This is used to retrieve service instance properties.
 It is also used to snapshots.
@@ -4996,28 +5091,42 @@ It can also be used to validate the existence of a property.</p>
 <h4 id="inetconv">inetconv</h4>
 <h3 id="troubleshooting">Troubleshooting</h3>
 <h4 id="basic-strategy">Basic Strategy</h4>
-<p>Here is general methodology intended as an introduction in how to resolve a service that fails.</p>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-39-1"><a id="__codelineno-39-1" name="__codelineno-39-1" href="#__codelineno-39-1"></a><span class="w">    </span>svcs<span class="w"> </span>-xv
+<p>Basic troubleshooting resolves around the following steps:</p>
+<ol>
+<li>Find out which service(s) failed.</li>
+<li>Find out the failed service's/services' dependencies.</li>
+<li>Find out detailed service information.</li>
+<li>Find out what processes are associated with the failing service and analyze them.</li>
+</ol>
+<p>In troubleshooting a service on the system, the first thing to find out is why a service isn't running. Starting at
+step 1, run the following command to find out which services failed:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-39-1"><a id="__codelineno-39-1" name="__codelineno-39-1" href="#__codelineno-39-1"></a>$<span class="w"> </span>svcs<span class="w"> </span>-xv
 </span></code></pre></div>
-<p>This command provides the following information:
-- a possible reason for the failure
-- location of the log file associated with the service
-- references for further reading</p>
-<p>Analysis during this step will frequently suffice to resolve your issue.
-However, this is not alway the case.</p>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-40-1"><a id="__codelineno-40-1" name="__codelineno-40-1" href="#__codelineno-40-1"></a><span class="w">    </span>svcs<span class="w"> </span>-d<span class="w"> </span>FMRI
+<p>This command lists all services that are either enabled but not running or preventing another service from running. In
+its output, for each service, you will find a reason for the service's current state and some other helpful resources
+that may help you during troubleshooting.</p>
+<p>Usually, this command should contain enough information to resolve your issue. If your issue is still not resolved,
+then the next step (step 2) is to list the suspect service's dependencies:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-40-1"><a id="__codelineno-40-1" name="__codelineno-40-1" href="#__codelineno-40-1"></a>$<span class="w"> </span>svcs<span class="w"> </span>-d<span class="w"> </span>failed-service
 </span></code></pre></div>
-<p>This command provides a list of services that the failed service requires.
-The failed service might be failing due to a service that it depends on not operating appropriately, although its status is online and it <em>appears</em> to function correctly.</p>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-41-1"><a id="__codelineno-41-1" name="__codelineno-41-1" href="#__codelineno-41-1"></a><span class="w">    </span>svcs<span class="w"> </span>-l<span class="w"> </span>FMRI
+<p>This command displays <code>failed-service</code>'s dependencies. You can use <code>svcs -x</code> on each service dependency to check its
+current status and to get additional resources when troubleshooting.</p>
+<p>Sometimes, a failed service might be failing due to a dependency not running correctly. Even though the current failing
+service may itself run correctly, one of its dependencies may be causing the service to fail despite the service being
+online. This is why this step is important.</p>
+<p>If you need additional information on the failed service itself, move on to step 3. List information about the failing
+service via the following command:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-41-1"><a id="__codelineno-41-1" name="__codelineno-41-1" href="#__codelineno-41-1"></a>$<span class="w"> </span>svcs<span class="w"> </span>-l<span class="w"> </span>failed-service
 </span></code></pre></div>
-<p>While this command provides similar information provided by the first command, this command will also provide information on services that are online and but might exhibit dubious behaviour.
-This command will provide information similar to the first command.</p>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-42-1"><a id="__codelineno-42-1" name="__codelineno-42-1" href="#__codelineno-42-1"></a><span class="w">    </span>svcs<span class="w"> </span>-d<span class="w"> </span>FMRI
+<p>This command will list all details about the service <code>failed-service</code>, which we can use to determine what's going on
+with the failed service. It may reveal crucial details even if the service is in an online state.</p>
+<p>If you still cannot find any helpful information, move on to step 4. Go back to one of the previous commands (shown
+below) and examine any processes that might be associated with the failing service:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-42-1"><a id="__codelineno-42-1" name="__codelineno-42-1" href="#__codelineno-42-1"></a>$<span class="w"> </span>svcs<span class="w"> </span>-d<span class="w"> </span>failed-service
 </span></code></pre></div>
-<p>Should analysis of the previous commands not be sufficient to resolve the issue, examination of the processes associated with suspicioous service might be necessary.
-Use this command to list all processes associated with the service.
-Use the tools from the previous section, System Monitoring, to scrutinise each process listed.</p>
+<p>This is the same command as in step 2. We return back to this command becaues it also lists processes associated with
+the failing service. This is the final step in troubleshooting a failing service. From here on, you should ues the
+commands from the <em>System Monitoring</em> section to analyze each process.</p>
 <h5 id="examples_3">Examples</h5>
 <p>To illustrate troubleshooting, we manipulate a service by removing a dependency:</p>
 <ul>
@@ -5058,8 +5167,10 @@ Use the tools from the previous section, System Monitoring, to scrutinise each p
 </span></code></pre></div>
 <p>We always obtain a reason which in our case pinpoints the error precisely.
 This is not always the case.</p>
-<h4 id="corrupt-service-configuration-revert-to-an-old-configuration">Corrupt Service Configuration: Revert to an Old Configuration</h4>
-<p>SMF periodically takes snapshots of the service configuration so that it is alway possible to revert to a previous configuration.</p>
+<h4 id="revert-to-an-older-service-configuration">Revert To An Older Service Configuration</h4>
+<p>If editing a service configuration goes wrong, you can restore a service configuration from a saved snapshot. SMF takes
+service configuration snapshots automatically in case something goes wrong, so you can always try reverting to a
+previous configuration to try fixing your issue.</p>
 <div class="language-bash highlight"><pre><span></span><code><span id="__span-46-1"><a id="__codelineno-46-1" name="__codelineno-46-1" href="#__codelineno-46-1"></a><span class="w">    </span><span class="c1"># List all cups services:</span>
 </span><span id="__span-46-2"><a id="__codelineno-46-2" name="__codelineno-46-2" href="#__codelineno-46-2"></a><span class="w">    </span>$<span class="w"> </span>svcs<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-i<span class="w"> </span>cups
 </span><span id="__span-46-3"><a id="__codelineno-46-3" name="__codelineno-46-3" href="#__codelineno-46-3"></a><span class="w">    </span>legacy_run<span class="w">     </span><span class="m">16</span>:33:35<span class="w"> </span>lrc:/etc/rc3_d/S99cups-browsed
@@ -5079,25 +5190,19 @@ This is not always the case.</p>
 </span><span id="__span-46-17"><a id="__codelineno-46-17" name="__codelineno-46-17" href="#__codelineno-46-17"></a><span class="w">    </span>svcadm<span class="w"> </span>restart<span class="w"> </span>svc:/application/cups/scheduler:default
 </span></code></pre></div>
 <h4 id="boot-failure">Boot Failure</h4>
-<ul>
-<li>On the boot menu, select =3= to load boot prompt</li>
-</ul>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-47-1"><a id="__codelineno-47-1" name="__codelineno-47-1" href="#__codelineno-47-1"></a><span class="w">    </span><span class="m">3</span>.<span class="w"> </span>Escape<span class="w"> </span>to<span class="w"> </span>loader<span class="w"> </span>prompt
+<p>If your system fails to boot due to a crucial service refusing to start, you can boot the system without any service
+milestone to get the system to boot.</p>
+<p>First, at the bootloader menu, select =3= to bring up the bootloader prompt.</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-47-1"><a id="__codelineno-47-1" name="__codelineno-47-1" href="#__codelineno-47-1"></a><span class="m">3</span>.<span class="w"> </span>Escape<span class="w"> </span>to<span class="w"> </span>loader<span class="w"> </span>prompt
 </span></code></pre></div>
-<ul>
-<li>Now boot without services by entering: <code>boot -m milestone=none</code>:</li>
-</ul>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-48-1"><a id="__codelineno-48-1" name="__codelineno-48-1" href="#__codelineno-48-1"></a><span class="w">    </span>OK<span class="w"> </span>boot<span class="w"> </span>-m<span class="w"> </span><span class="nv">milestone</span><span class="o">=</span>none
+<p>Next, enter <code>boot -m milestone=none</code>:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-48-1"><a id="__codelineno-48-1" name="__codelineno-48-1" href="#__codelineno-48-1"></a>OK<span class="w"> </span>boot<span class="w"> </span>-m<span class="w"> </span><span class="nv">milestone</span><span class="o">=</span>none
 </span></code></pre></div>
-<ul>
-<li>Login as root and enable all services:</li>
-</ul>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-49-1"><a id="__codelineno-49-1" name="__codelineno-49-1" href="#__codelineno-49-1"></a><span class="w">    </span>svcadm<span class="w"> </span>milestone<span class="w"> </span>all
+<p>This will boot the system without reaching any milestone. The intent is to get the system to boot successfully </p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-49-1"><a id="__codelineno-49-1" name="__codelineno-49-1" href="#__codelineno-49-1"></a>$<span class="w"> </span>svcadm<span class="w"> </span>milestone<span class="w"> </span>all
 </span></code></pre></div>
-<ul>
-<li>Now the system will boot and fail. So use <code>svcs</code> to determine which services are failing:</li>
-</ul>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-50-1"><a id="__codelineno-50-1" name="__codelineno-50-1" href="#__codelineno-50-1"></a><span class="w">    </span>svcs<span class="w"> </span>-a
+<p>Now the system will boot and fail. Uses <code>svcs</code> to determine which services are failing:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-50-1"><a id="__codelineno-50-1" name="__codelineno-50-1" href="#__codelineno-50-1"></a>$<span class="w"> </span>svcs<span class="w"> </span>-a
 </span></code></pre></div>
 <h4 id="maintenance-mode">Maintenance Mode</h4>
 <h2 id="configuring-and-tuning">Configuring and Tuning</h2>
@@ -5508,34 +5613,46 @@ Here are just a few of them:</p>
 </div>
 </div>
 <h2 id="virtualization">Virtualization</h2>
-<p>&lt; Place holder &gt;</p>
-<h3 id="openindiana-as-a-virtualization-host-server">OpenIndiana as a virtualization host server</h3>
+<p>Virtualization with illumos is unique in that it supports <strong>both</strong> KVM and bhyve. Whether you are coming from Linux or
+FreeBSD, illumos, and therefore OpenIndiana, supports popular virtualization technologies that will make you feel at
+home no matter your background.</p>
+<p>At the moment, bhyve is the preferred virtualization solution in OpenIndiana. You will find out why in the system
+requirements, but there are plenty of other valid reasons too.</p>
+<p>For easy virtualization, OpenIndiana also has VirtualBox available for installation.</p>
+<h3 id="system-requirements">System Requirements</h3>
+<p>First and foremost, your CPU must support virtualization extensions. Double check this by entering your computer's
+BIOS settings. This feature may be called <code>VT-d</code>, <code>VT-x</code>, <code>AMD-V</code>, or <code>AMD SVM</code>. This is required for <em>any</em> hypervisor
+you want to use.</p>
+<p>If using KVM, you <strong>must</strong> have an Intel CPU with EPT support. Most modern Intel CPUs will have EPT, but older ones,
+such as the Core2 Duo and Core2 Quad line of CPUs, don't. To check if your CPU supports EPT, visit
+<a href="https://www.intel.com/content/www/us/en/ark.html#@Processors">https://www.intel.com/content/www/us/en/ark.html#@Processors</a> to look up your CPU's features.</p>
+<p>Unfortunately, AMD CPUs are completely unsupported with KVM in OpenIndiana. You must use bhyve if you do not have an
+Intel CPU.</p>
+<h3 id="using-kvm">Using KVM</h3>
 <div class="info">
 <div class="admonition info">
-<p class="admonition-title">Documentation Team</p>
-<p>ITEMS TO WRITE ABOUT:</p>
-<ul>
-<li>Qemu-KVM (KVM) walkthrough<ul>
-<li>illumos KVM port does not support AMD processors.</li>
-<li>Intel processors require EPT support.</li>
-</ul>
-</li>
-<li>Virtualbox walkthrough<ul>
-<li>There is no package for this yet, but folks do have it working, see the wiki for details.</li>
-</ul>
-</li>
-</ul>
+<p class="admonition-title">TODO</p>
+<p>Write a walkhrough with KVM on illumos. Maybe mention virt-manager too?</p>
 </div>
 </div>
+<h3 id="using-bhyve">Using bhyve</h3>
 <div class="info">
 <div class="admonition info">
-<p class="admonition-title">Documentation Team</p>
-<p>ITEMS TO WRITE ABOUT:</p>
-<p>In a nutshell, most modern Intel processors such as i3, i5, i7, and Xeon provide EPT support.
-Most older processors such as Core2duo and Core2Quad lack EPT support, and a few of them lack virtualization support at all.
-You can check your processor for EPT support via the following link: <a href="http://ark.intel.com/Products/VirtualizationTechnology">http://ark.intel.com/Products/VirtualizationTechnology</a></p>
+<p class="admonition-title">TODO</p>
+<p>Write a walkhrough with bhyve on illumos. Maybe mention virt-manager too?</p>
 </div>
 </div>
+<h3 id="using-virtualbox">Using VirtualBox</h3>
+<p>OpenIndiana supports VirtualBox for easy virtualization. To install VirtualBox, simply install the <code>virtualbox</code> package
+like so:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-83-1"><a id="__codelineno-83-1" name="__codelineno-83-1" href="#__codelineno-83-1"></a>$<span class="w"> </span>sudo<span class="w"> </span>pkg<span class="w"> </span>install<span class="w"> </span>virtualbox
+</span></code></pre></div>
+<p>Using VirtualBox under OpenIndiana is nothing special in comparison to using it on Windows, Linux, and others. To get
+started, click on the "New button". In the window that pops up, give your new virtual machine an appropriate name, and
+locate the disk image of the OS you would like to install in the VM. If needed, adjust the <em>OS</em>, <em>OS Distribution</em> (if
+applicable), and <em>OS Version</em>. Additionally, adjust the virtual hardware (allocated CPU cores, RAM, etc.) and virtual
+hard disk devices too (allocated storage, virtual hard drive type, etc). When you're finished, click "Finish", and then
+your newly created VM will launch.</p>
 <h2 id="localization">Localization</h2>
 <h3 id="language">Language</h3>
 <p>A <em>locale</em> determines the language and encoding used for system and programs' messages, representation of dates and so on. The command <code>locale</code> prints the locale currently in use.</p>
@@ -5558,8 +5675,8 @@ An invalid value for <code>LANG</code> will cause errors and/or American English
 <p>By default, when logging into a graphical session the system default locale will be used. However, when there are multiple users on the same system it may be desirable to set locale on a per-user basis.
 This can be done by editing (or creating) the <code>.dmrc</code> configuration file in the user's home directory.
 This file is used to specify settings for the display manager (<em>lightdm</em>). The example <code>.dmrc</code> file below uses a <code>Language=</code> entry to set the user's locale to German (Germany).</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-83-1"><a id="__codelineno-83-1" name="__codelineno-83-1" href="#__codelineno-83-1"></a>[Desktop]
-</span><span id="__span-83-2"><a id="__codelineno-83-2" name="__codelineno-83-2" href="#__codelineno-83-2"></a>Language=de_DE.UTF-8
+<div class="language-text highlight"><pre><span></span><code><span id="__span-84-1"><a id="__codelineno-84-1" name="__codelineno-84-1" href="#__codelineno-84-1"></a>[Desktop]
+</span><span id="__span-84-2"><a id="__codelineno-84-2" name="__codelineno-84-2" href="#__codelineno-84-2"></a>Language=de_DE.UTF-8
 </span></code></pre></div>
 <p>The locale can also be configured directly in <code>.profile</code> or <code>.xprofile</code> using the <code>LANG</code> environment variable. In OI, <a href="https://github.com/OpenIndiana/oi-userland/blob/oi/hipster/components/desktop/lightdm/files/lightdm-session#L31-L36">these files are read when <em>lightdm</em> starts</a>.</p>
 <div class="note">
@@ -5573,9 +5690,9 @@ This file is used to specify settings for the display manager (<em>lightdm</em>)
 The <code>tzselect</code> utility can be used to determine the appropriate timezone name to use in <code>/etc/default/init</code>.</p>
 <h3 id="example-system-localization-defaults">Example system localization defaults</h3>
 <p>This example of <code>/etc/default/init</code> sets the locale to German (Germany) and the timezone to Germany</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-84-1"><a id="__codelineno-84-1" name="__codelineno-84-1" href="#__codelineno-84-1"></a>TZ=Europe/Berlin
-</span><span id="__span-84-2"><a id="__codelineno-84-2" name="__codelineno-84-2" href="#__codelineno-84-2"></a>CMASK=022
-</span><span id="__span-84-3"><a id="__codelineno-84-3" name="__codelineno-84-3" href="#__codelineno-84-3"></a>LANG=de_DE.UTF-8
+<div class="language-text highlight"><pre><span></span><code><span id="__span-85-1"><a id="__codelineno-85-1" name="__codelineno-85-1" href="#__codelineno-85-1"></a>TZ=Europe/Berlin
+</span><span id="__span-85-2"><a id="__codelineno-85-2" name="__codelineno-85-2" href="#__codelineno-85-2"></a>CMASK=022
+</span><span id="__span-85-3"><a id="__codelineno-85-3" name="__codelineno-85-3" href="#__codelineno-85-3"></a>LANG=de_DE.UTF-8
 </span></code></pre></div>
 <h3 id="granular-localization-customization">Granular localization customization</h3>
 <p>It is also possible to configure the system to use certain aspects of one locale in combination with another. Such as using a currency associated with a different language. This is done with <code>LC_</code> locale environment variables.
@@ -5598,57 +5715,57 @@ They can be set globally in <code>/etc/default/init</code>, or on a per-user bas
 <p>Option None can be used to configure networking manually, without NWAM, after installation.</p>
 <h3 id="changing-from-nwam-to-manual-configuration">Changing from NWAM to Manual Configuration</h3>
 <p>If during install you enabled NWAM, and if you want to disable NWAM you can proceed as follows :</p>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-85-1"><a id="__codelineno-85-1" name="__codelineno-85-1" href="#__codelineno-85-1"></a><span class="c1"># svcadm disable physical:nwam</span>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-86-1"><a id="__codelineno-86-1" name="__codelineno-86-1" href="#__codelineno-86-1"></a><span class="c1"># svcadm disable physical:nwam</span>
 </span></code></pre></div>
 <p>Define your IP/hostname in <code>/etc/hosts</code>. For example:</p>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-86-1"><a id="__codelineno-86-1" name="__codelineno-86-1" href="#__codelineno-86-1"></a><span class="m">192</span>.168.1.22<span class="w"> </span>hostname<span class="w"> </span>hostname.local<span class="w"> </span>localhost<span class="w"> </span>loghost
-</span><span id="__span-86-2"><a id="__codelineno-86-2" name="__codelineno-86-2" href="#__codelineno-86-2"></a><span class="c1"># Subsittude 192.168.1.22 for YOUR IP</span>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-87-1"><a id="__codelineno-87-1" name="__codelineno-87-1" href="#__codelineno-87-1"></a><span class="m">192</span>.168.1.22<span class="w"> </span>hostname<span class="w"> </span>hostname.local<span class="w"> </span>localhost<span class="w"> </span>loghost
+</span><span id="__span-87-2"><a id="__codelineno-87-2" name="__codelineno-87-2" href="#__codelineno-87-2"></a><span class="c1"># Subsittude 192.168.1.22 for YOUR IP</span>
 </span></code></pre></div>
 <p>Enable the default physical service with <code>svcadm</code> and configure the <code>interface</code>:</p>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-87-1"><a id="__codelineno-87-1" name="__codelineno-87-1" href="#__codelineno-87-1"></a><span class="c1"># svcadm enable physical:default</span>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-88-1"><a id="__codelineno-88-1" name="__codelineno-88-1" href="#__codelineno-88-1"></a><span class="c1"># svcadm enable physical:default</span>
 </span></code></pre></div>
 <p>There are multiple ways to configure the interface : using <code>sysding</code> or directly with <a href="https://illumos.org/man/8/ipadm"><code>ipadm</code></a>.</p>
 <p>For more information on <code>sysding</code>, see the section on Configuring and Tuning.</p>
 <p>To show the currently assigned addresses, you can use <code>ipadm</code> with no arguments (same as using the <code>show-addr</code> argument). For example, a system with one interface using DHCP and IPv4 would produce this output:</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-88-1"><a id="__codelineno-88-1" name="__codelineno-88-1" href="#__codelineno-88-1"></a>ADDROBJ           TYPE     STATE        ADDR
-</span><span id="__span-88-2"><a id="__codelineno-88-2" name="__codelineno-88-2" href="#__codelineno-88-2"></a>lo0/v4            static   ok           127.0.0.1/8
-</span><span id="__span-88-3"><a id="__codelineno-88-3" name="__codelineno-88-3" href="#__codelineno-88-3"></a>e1000g0/_b        dhcp     ok           192.168.0.10/24
+<div class="language-text highlight"><pre><span></span><code><span id="__span-89-1"><a id="__codelineno-89-1" name="__codelineno-89-1" href="#__codelineno-89-1"></a>ADDROBJ           TYPE     STATE        ADDR
+</span><span id="__span-89-2"><a id="__codelineno-89-2" name="__codelineno-89-2" href="#__codelineno-89-2"></a>lo0/v4            static   ok           127.0.0.1/8
+</span><span id="__span-89-3"><a id="__codelineno-89-3" name="__codelineno-89-3" href="#__codelineno-89-3"></a>e1000g0/_b        dhcp     ok           192.168.0.10/24
 </span></code></pre></div>
 <p>To configure an interface with <code>ipadm</code>:</p>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-89-1"><a id="__codelineno-89-1" name="__codelineno-89-1" href="#__codelineno-89-1"></a><span class="c1"># ipadm create-addr -T static -a local=192.168.1.22/24 bge0/v4static</span>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-90-1"><a id="__codelineno-90-1" name="__codelineno-90-1" href="#__codelineno-90-1"></a><span class="c1"># ipadm create-addr -T static -a local=192.168.1.22/24 bge0/v4static</span>
 </span></code></pre></div>
 <p>or</p>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-90-1"><a id="__codelineno-90-1" name="__codelineno-90-1" href="#__codelineno-90-1"></a><span class="c1"># ipadm create-addr -T dhcp bge0/dhclient</span>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-91-1"><a id="__codelineno-91-1" name="__codelineno-91-1" href="#__codelineno-91-1"></a><span class="c1"># ipadm create-addr -T dhcp bge0/dhclient</span>
 </span></code></pre></div>
 <p>The previous example sets up DHCP without using NWAM.  NWAM is more than DHCP, because NWAM automatically configures any new interfaces, while the above way to manually setup DHCP is fixed for a specific interface.</p>
 <p>If you do not know what the interface name is (<code>bge0</code> in this case); then type in</p>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-91-1"><a id="__codelineno-91-1" name="__codelineno-91-1" href="#__codelineno-91-1"></a>$<span class="w"> </span>dladm<span class="w"> </span>show-link
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-92-1"><a id="__codelineno-92-1" name="__codelineno-92-1" href="#__codelineno-92-1"></a>$<span class="w"> </span>dladm<span class="w"> </span>show-link
 </span></code></pre></div>
 <p>or:</p>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-92-1"><a id="__codelineno-92-1" name="__codelineno-92-1" href="#__codelineno-92-1"></a>$<span class="w"> </span>kstat<span class="w"> </span>-c<span class="w"> </span>net<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>net
-</span><span id="__span-92-2"><a id="__codelineno-92-2" name="__codelineno-92-2" href="#__codelineno-92-2"></a>
-</span><span id="__span-92-3"><a id="__codelineno-92-3" name="__codelineno-92-3" href="#__codelineno-92-3"></a><span class="c1"># look for hme0, bge0, e1000g0 or soemthing that resembles the driver in use.</span>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-93-1"><a id="__codelineno-93-1" name="__codelineno-93-1" href="#__codelineno-93-1"></a>$<span class="w"> </span>kstat<span class="w"> </span>-c<span class="w"> </span>net<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>net
+</span><span id="__span-93-2"><a id="__codelineno-93-2" name="__codelineno-93-2" href="#__codelineno-93-2"></a>
+</span><span id="__span-93-3"><a id="__codelineno-93-3" name="__codelineno-93-3" href="#__codelineno-93-3"></a><span class="c1"># look for hme0, bge0, e1000g0 or soemthing that resembles the driver in use.</span>
 </span></code></pre></div>
 <p>Add gateway</p>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-93-1"><a id="__codelineno-93-1" name="__codelineno-93-1" href="#__codelineno-93-1"></a><span class="c1"># route -p add default 192.168.1.121</span>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-94-1"><a id="__codelineno-94-1" name="__codelineno-94-1" href="#__codelineno-94-1"></a><span class="c1"># route -p add default 192.168.1.121</span>
 </span></code></pre></div>
 <p>or</p>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-94-1"><a id="__codelineno-94-1" name="__codelineno-94-1" href="#__codelineno-94-1"></a><span class="c1"># nano /etc/defaultrouter</span>
-</span><span id="__span-94-2"><a id="__codelineno-94-2" name="__codelineno-94-2" href="#__codelineno-94-2"></a>
-</span><span id="__span-94-3"><a id="__codelineno-94-3" name="__codelineno-94-3" href="#__codelineno-94-3"></a><span class="c1"># Enter in your gateways IP</span>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-95-1"><a id="__codelineno-95-1" name="__codelineno-95-1" href="#__codelineno-95-1"></a><span class="c1"># nano /etc/defaultrouter</span>
+</span><span id="__span-95-2"><a id="__codelineno-95-2" name="__codelineno-95-2" href="#__codelineno-95-2"></a>
+</span><span id="__span-95-3"><a id="__codelineno-95-3" name="__codelineno-95-3" href="#__codelineno-95-3"></a><span class="c1"># Enter in your gateways IP</span>
 </span></code></pre></div>
 <p>or use the <code>/etc/sysding.conf</code> file to configure a default router and DNS servers.</p>
 <p>Set DNS server(s)</p>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-95-1"><a id="__codelineno-95-1" name="__codelineno-95-1" href="#__codelineno-95-1"></a><span class="c1"># nano /etc/resolv.conf</span>
-</span><span id="__span-95-2"><a id="__codelineno-95-2" name="__codelineno-95-2" href="#__codelineno-95-2"></a>
-</span><span id="__span-95-3"><a id="__codelineno-95-3" name="__codelineno-95-3" href="#__codelineno-95-3"></a><span class="c1"># Enter in the DNS server IP(s)</span>
-</span><span id="__span-95-4"><a id="__codelineno-95-4" name="__codelineno-95-4" href="#__codelineno-95-4"></a>nameserver<span class="w"> </span><span class="m">192</span>.168.1.121
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-96-1"><a id="__codelineno-96-1" name="__codelineno-96-1" href="#__codelineno-96-1"></a><span class="c1"># nano /etc/resolv.conf</span>
+</span><span id="__span-96-2"><a id="__codelineno-96-2" name="__codelineno-96-2" href="#__codelineno-96-2"></a>
+</span><span id="__span-96-3"><a id="__codelineno-96-3" name="__codelineno-96-3" href="#__codelineno-96-3"></a><span class="c1"># Enter in the DNS server IP(s)</span>
+</span><span id="__span-96-4"><a id="__codelineno-96-4" name="__codelineno-96-4" href="#__codelineno-96-4"></a>nameserver<span class="w"> </span><span class="m">192</span>.168.1.121
 </span></code></pre></div>
 <p>or</p>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-96-1"><a id="__codelineno-96-1" name="__codelineno-96-1" href="#__codelineno-96-1"></a><span class="c1"># echo &quot;nameserver 192.168.1.121&quot; &gt;&gt; /etc/resolv.conf</span>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-97-1"><a id="__codelineno-97-1" name="__codelineno-97-1" href="#__codelineno-97-1"></a><span class="c1"># echo &quot;nameserver 192.168.1.121&quot; &gt;&gt; /etc/resolv.conf</span>
 </span></code></pre></div>
 <p>Restart</p>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-97-1"><a id="__codelineno-97-1" name="__codelineno-97-1" href="#__codelineno-97-1"></a><span class="c1"># reboot</span>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-98-1"><a id="__codelineno-98-1" name="__codelineno-98-1" href="#__codelineno-98-1"></a><span class="c1"># reboot</span>
 </span></code></pre></div>
 <div class="note">
 <div class="admonition note">
@@ -5656,7 +5773,7 @@ They can be set globally in <code>/etc/default/init</code>, or on a per-user bas
 <p>IF you cannot ping an external IP (e.g. google.com) run this command and try again.</p>
 </div>
 </div>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-98-1"><a id="__codelineno-98-1" name="__codelineno-98-1" href="#__codelineno-98-1"></a><span class="c1"># cp /etc/nsswitch.dns /etc/nsswitch.conf</span>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-99-1"><a id="__codelineno-99-1" name="__codelineno-99-1" href="#__codelineno-99-1"></a><span class="c1"># cp /etc/nsswitch.dns /etc/nsswitch.conf</span>
 </span></code></pre></div>
 <p>credit for this section of the docs go to <a href="https://www.reddit.com/user/127b">/u/127b</a></p>
 <h3 id="more-on-automatic-configuration-nwam">More on Automatic Configuration (NWAM)</h3>
@@ -5667,168 +5784,168 @@ They can be set globally in <code>/etc/default/init</code>, or on a per-user bas
 <p>On its backend, NWAM relies on <code>nwamd</code>, the NWAM policy engine daemon and <code>netcfgd</code>, the NWAM repository daemon.</p>
 <p>Access to the command line and GUI tools is controlled via security profiles 'Network Autoconf Admin' and 'Network Autoconf user'.</p>
 <p>To create NWAM profile use <code>nwamcfg</code> tool.</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-99-1"><a id="__codelineno-99-1" name="__codelineno-99-1" href="#__codelineno-99-1"></a># nwamcfg
-</span><span id="__span-99-2"><a id="__codelineno-99-2" name="__codelineno-99-2" href="#__codelineno-99-2"></a>nwamcfg&gt; create ncp Abroad
-</span><span id="__span-99-3"><a id="__codelineno-99-3" name="__codelineno-99-3" href="#__codelineno-99-3"></a>nwamcfg:ncp:Abroad&gt; end
+<div class="language-text highlight"><pre><span></span><code><span id="__span-100-1"><a id="__codelineno-100-1" name="__codelineno-100-1" href="#__codelineno-100-1"></a># nwamcfg
+</span><span id="__span-100-2"><a id="__codelineno-100-2" name="__codelineno-100-2" href="#__codelineno-100-2"></a>nwamcfg&gt; create ncp Abroad
+</span><span id="__span-100-3"><a id="__codelineno-100-3" name="__codelineno-100-3" href="#__codelineno-100-3"></a>nwamcfg:ncp:Abroad&gt; end
 </span></code></pre></div>
 <p>Now you can see a new profile in the list of NCPs:</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-100-1"><a id="__codelineno-100-1" name="__codelineno-100-1" href="#__codelineno-100-1"></a>nwamcfg&gt; list
-</span><span id="__span-100-2"><a id="__codelineno-100-2" name="__codelineno-100-2" href="#__codelineno-100-2"></a>NCPs:
-</span><span id="__span-100-3"><a id="__codelineno-100-3" name="__codelineno-100-3" href="#__codelineno-100-3"></a>Abroad
-</span><span id="__span-100-4"><a id="__codelineno-100-4" name="__codelineno-100-4" href="#__codelineno-100-4"></a>Automatic
-</span><span id="__span-100-5"><a id="__codelineno-100-5" name="__codelineno-100-5" href="#__codelineno-100-5"></a>Locations:
-</span><span id="__span-100-6"><a id="__codelineno-100-6" name="__codelineno-100-6" href="#__codelineno-100-6"></a>Automatic
-</span><span id="__span-100-7"><a id="__codelineno-100-7" name="__codelineno-100-7" href="#__codelineno-100-7"></a>NoNet
-</span><span id="__span-100-8"><a id="__codelineno-100-8" name="__codelineno-100-8" href="#__codelineno-100-8"></a>User
-</span><span id="__span-100-9"><a id="__codelineno-100-9" name="__codelineno-100-9" href="#__codelineno-100-9"></a>nwamcfg&gt;
+<div class="language-text highlight"><pre><span></span><code><span id="__span-101-1"><a id="__codelineno-101-1" name="__codelineno-101-1" href="#__codelineno-101-1"></a>nwamcfg&gt; list
+</span><span id="__span-101-2"><a id="__codelineno-101-2" name="__codelineno-101-2" href="#__codelineno-101-2"></a>NCPs:
+</span><span id="__span-101-3"><a id="__codelineno-101-3" name="__codelineno-101-3" href="#__codelineno-101-3"></a>Abroad
+</span><span id="__span-101-4"><a id="__codelineno-101-4" name="__codelineno-101-4" href="#__codelineno-101-4"></a>Automatic
+</span><span id="__span-101-5"><a id="__codelineno-101-5" name="__codelineno-101-5" href="#__codelineno-101-5"></a>Locations:
+</span><span id="__span-101-6"><a id="__codelineno-101-6" name="__codelineno-101-6" href="#__codelineno-101-6"></a>Automatic
+</span><span id="__span-101-7"><a id="__codelineno-101-7" name="__codelineno-101-7" href="#__codelineno-101-7"></a>NoNet
+</span><span id="__span-101-8"><a id="__codelineno-101-8" name="__codelineno-101-8" href="#__codelineno-101-8"></a>User
+</span><span id="__span-101-9"><a id="__codelineno-101-9" name="__codelineno-101-9" href="#__codelineno-101-9"></a>nwamcfg&gt;
 </span></code></pre></div>
 <p>The network interface to be managed under the new profile can be set and configured with <code>create ncu</code> command:</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-101-1"><a id="__codelineno-101-1" name="__codelineno-101-1" href="#__codelineno-101-1"></a># nwamcfg
-</span><span id="__span-101-2"><a id="__codelineno-101-2" name="__codelineno-101-2" href="#__codelineno-101-2"></a>nwamcfg&gt; select ncp Abroad
-</span><span id="__span-101-3"><a id="__codelineno-101-3" name="__codelineno-101-3" href="#__codelineno-101-3"></a>nwamcfg:ncp:Abroad&gt; create ncu phys e1000g0
-</span><span id="__span-101-4"><a id="__codelineno-101-4" name="__codelineno-101-4" href="#__codelineno-101-4"></a>Created ncu &#39;e1000g0&#39;. Walking properties ...
-</span><span id="__span-101-5"><a id="__codelineno-101-5" name="__codelineno-101-5" href="#__codelineno-101-5"></a>activation-mode (manual) [manual|prioritized]&gt; prioritized
-</span><span id="__span-101-6"><a id="__codelineno-101-6" name="__codelineno-101-6" href="#__codelineno-101-6"></a>enabled (true) [true|false]&gt;
-</span><span id="__span-101-7"><a id="__codelineno-101-7" name="__codelineno-101-7" href="#__codelineno-101-7"></a>priority-group&gt; 0
-</span><span id="__span-101-8"><a id="__codelineno-101-8" name="__codelineno-101-8" href="#__codelineno-101-8"></a>priority-mode [exclusive|shared|all]&gt; exclusive
-</span><span id="__span-101-9"><a id="__codelineno-101-9" name="__codelineno-101-9" href="#__codelineno-101-9"></a>link-mac-addr&gt;
-</span><span id="__span-101-10"><a id="__codelineno-101-10" name="__codelineno-101-10" href="#__codelineno-101-10"></a>link-autopush&gt;
-</span><span id="__span-101-11"><a id="__codelineno-101-11" name="__codelineno-101-11" href="#__codelineno-101-11"></a>link-mtu&gt;
-</span><span id="__span-101-12"><a id="__codelineno-101-12" name="__codelineno-101-12" href="#__codelineno-101-12"></a>nwamcfg:ncp:Abroad:ncu:e1000g0&gt;
+<div class="language-text highlight"><pre><span></span><code><span id="__span-102-1"><a id="__codelineno-102-1" name="__codelineno-102-1" href="#__codelineno-102-1"></a># nwamcfg
+</span><span id="__span-102-2"><a id="__codelineno-102-2" name="__codelineno-102-2" href="#__codelineno-102-2"></a>nwamcfg&gt; select ncp Abroad
+</span><span id="__span-102-3"><a id="__codelineno-102-3" name="__codelineno-102-3" href="#__codelineno-102-3"></a>nwamcfg:ncp:Abroad&gt; create ncu phys e1000g0
+</span><span id="__span-102-4"><a id="__codelineno-102-4" name="__codelineno-102-4" href="#__codelineno-102-4"></a>Created ncu &#39;e1000g0&#39;. Walking properties ...
+</span><span id="__span-102-5"><a id="__codelineno-102-5" name="__codelineno-102-5" href="#__codelineno-102-5"></a>activation-mode (manual) [manual|prioritized]&gt; prioritized
+</span><span id="__span-102-6"><a id="__codelineno-102-6" name="__codelineno-102-6" href="#__codelineno-102-6"></a>enabled (true) [true|false]&gt;
+</span><span id="__span-102-7"><a id="__codelineno-102-7" name="__codelineno-102-7" href="#__codelineno-102-7"></a>priority-group&gt; 0
+</span><span id="__span-102-8"><a id="__codelineno-102-8" name="__codelineno-102-8" href="#__codelineno-102-8"></a>priority-mode [exclusive|shared|all]&gt; exclusive
+</span><span id="__span-102-9"><a id="__codelineno-102-9" name="__codelineno-102-9" href="#__codelineno-102-9"></a>link-mac-addr&gt;
+</span><span id="__span-102-10"><a id="__codelineno-102-10" name="__codelineno-102-10" href="#__codelineno-102-10"></a>link-autopush&gt;
+</span><span id="__span-102-11"><a id="__codelineno-102-11" name="__codelineno-102-11" href="#__codelineno-102-11"></a>link-mtu&gt;
+</span><span id="__span-102-12"><a id="__codelineno-102-12" name="__codelineno-102-12" href="#__codelineno-102-12"></a>nwamcfg:ncp:Abroad:ncu:e1000g0&gt;
 </span></code></pre></div>
 <p>Most important here is the <code>activation-mode</code>, which states if the profile is to be automatically set based on certain policies or if it is to be manually set using nwamadm.
 The latter should be most likely the case in a server environment.
 The <code>priority-group</code> and <code>priority-mode</code> here are set to (0 / exclusive).
 This says that the profile is for wired access and will always be the only active one at a time.</p>
 <p>If after listing the changes you are satisfied with the configuration, permanently store it using <code>commit</code> command:</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-102-1"><a id="__codelineno-102-1" name="__codelineno-102-1" href="#__codelineno-102-1"></a>nwamcfg:ncp:Abroad:ncu:e1000g0&gt; list
-</span><span id="__span-102-2"><a id="__codelineno-102-2" name="__codelineno-102-2" href="#__codelineno-102-2"></a>ncu:e1000g0
-</span><span id="__span-102-3"><a id="__codelineno-102-3" name="__codelineno-102-3" href="#__codelineno-102-3"></a> type link
-</span><span id="__span-102-4"><a id="__codelineno-102-4" name="__codelineno-102-4" href="#__codelineno-102-4"></a> class phys
-</span><span id="__span-102-5"><a id="__codelineno-102-5" name="__codelineno-102-5" href="#__codelineno-102-5"></a> parent &quot;Abroad&quot;
-</span><span id="__span-102-6"><a id="__codelineno-102-6" name="__codelineno-102-6" href="#__codelineno-102-6"></a> activation-mode prioritized
-</span><span id="__span-102-7"><a id="__codelineno-102-7" name="__codelineno-102-7" href="#__codelineno-102-7"></a> enabled true
-</span><span id="__span-102-8"><a id="__codelineno-102-8" name="__codelineno-102-8" href="#__codelineno-102-8"></a> priority-group 0
-</span><span id="__span-102-9"><a id="__codelineno-102-9" name="__codelineno-102-9" href="#__codelineno-102-9"></a> priority-mode exclusive
-</span><span id="__span-102-10"><a id="__codelineno-102-10" name="__codelineno-102-10" href="#__codelineno-102-10"></a>nwamcfg:ncp:Abroad:ncu:e1000g0&gt; commit
-</span><span id="__span-102-11"><a id="__codelineno-102-11" name="__codelineno-102-11" href="#__codelineno-102-11"></a>Committed changes
-</span><span id="__span-102-12"><a id="__codelineno-102-12" name="__codelineno-102-12" href="#__codelineno-102-12"></a>nwamcfg:ncp:Abroad:ncu:e1000g0&gt; end
+<div class="language-text highlight"><pre><span></span><code><span id="__span-103-1"><a id="__codelineno-103-1" name="__codelineno-103-1" href="#__codelineno-103-1"></a>nwamcfg:ncp:Abroad:ncu:e1000g0&gt; list
+</span><span id="__span-103-2"><a id="__codelineno-103-2" name="__codelineno-103-2" href="#__codelineno-103-2"></a>ncu:e1000g0
+</span><span id="__span-103-3"><a id="__codelineno-103-3" name="__codelineno-103-3" href="#__codelineno-103-3"></a> type link
+</span><span id="__span-103-4"><a id="__codelineno-103-4" name="__codelineno-103-4" href="#__codelineno-103-4"></a> class phys
+</span><span id="__span-103-5"><a id="__codelineno-103-5" name="__codelineno-103-5" href="#__codelineno-103-5"></a> parent &quot;Abroad&quot;
+</span><span id="__span-103-6"><a id="__codelineno-103-6" name="__codelineno-103-6" href="#__codelineno-103-6"></a> activation-mode prioritized
+</span><span id="__span-103-7"><a id="__codelineno-103-7" name="__codelineno-103-7" href="#__codelineno-103-7"></a> enabled true
+</span><span id="__span-103-8"><a id="__codelineno-103-8" name="__codelineno-103-8" href="#__codelineno-103-8"></a> priority-group 0
+</span><span id="__span-103-9"><a id="__codelineno-103-9" name="__codelineno-103-9" href="#__codelineno-103-9"></a> priority-mode exclusive
+</span><span id="__span-103-10"><a id="__codelineno-103-10" name="__codelineno-103-10" href="#__codelineno-103-10"></a>nwamcfg:ncp:Abroad:ncu:e1000g0&gt; commit
+</span><span id="__span-103-11"><a id="__codelineno-103-11" name="__codelineno-103-11" href="#__codelineno-103-11"></a>Committed changes
+</span><span id="__span-103-12"><a id="__codelineno-103-12" name="__codelineno-103-12" href="#__codelineno-103-12"></a>nwamcfg:ncp:Abroad:ncu:e1000g0&gt; end
 </span></code></pre></div>
 <p>After an interface has been assigned to the profile, its IP configuration has to be defined:</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-103-1"><a id="__codelineno-103-1" name="__codelineno-103-1" href="#__codelineno-103-1"></a>nwamcfg:ncp:Abroad&gt; create ncu ip e1000g0
-</span><span id="__span-103-2"><a id="__codelineno-103-2" name="__codelineno-103-2" href="#__codelineno-103-2"></a>Created ncu &#39;e1000g0&#39;. Walking properties ...
-</span><span id="__span-103-3"><a id="__codelineno-103-3" name="__codelineno-103-3" href="#__codelineno-103-3"></a>enabled (true) [true|false]&gt;
-</span><span id="__span-103-4"><a id="__codelineno-103-4" name="__codelineno-103-4" href="#__codelineno-103-4"></a>ip-version (ipv4,ipv6) [ipv4|ipv6]&gt; ipv4
-</span><span id="__span-103-5"><a id="__codelineno-103-5" name="__codelineno-103-5" href="#__codelineno-103-5"></a>ipv4-addrsrc (dhcp) [dhcp|static]&gt; static
-</span><span id="__span-103-6"><a id="__codelineno-103-6" name="__codelineno-103-6" href="#__codelineno-103-6"></a>ipv4-addr&gt; 192.168.100.100
-</span><span id="__span-103-7"><a id="__codelineno-103-7" name="__codelineno-103-7" href="#__codelineno-103-7"></a>ipv4-default-route&gt; 192.168.100.1
-</span><span id="__span-103-8"><a id="__codelineno-103-8" name="__codelineno-103-8" href="#__codelineno-103-8"></a>nwamcfg:ncp:Abroad:ncu:e1000g0&gt; list
-</span><span id="__span-103-9"><a id="__codelineno-103-9" name="__codelineno-103-9" href="#__codelineno-103-9"></a>ncu:e1000g0
-</span><span id="__span-103-10"><a id="__codelineno-103-10" name="__codelineno-103-10" href="#__codelineno-103-10"></a> type interface
-</span><span id="__span-103-11"><a id="__codelineno-103-11" name="__codelineno-103-11" href="#__codelineno-103-11"></a> class ip
-</span><span id="__span-103-12"><a id="__codelineno-103-12" name="__codelineno-103-12" href="#__codelineno-103-12"></a> parent &quot;Abroad&quot;
-</span><span id="__span-103-13"><a id="__codelineno-103-13" name="__codelineno-103-13" href="#__codelineno-103-13"></a> enabled true
-</span><span id="__span-103-14"><a id="__codelineno-103-14" name="__codelineno-103-14" href="#__codelineno-103-14"></a> ip-version ipv4
-</span><span id="__span-103-15"><a id="__codelineno-103-15" name="__codelineno-103-15" href="#__codelineno-103-15"></a> ipv4-addrsrc static
-</span><span id="__span-103-16"><a id="__codelineno-103-16" name="__codelineno-103-16" href="#__codelineno-103-16"></a> ipv4-addr &quot;192.168.100.100&quot;
-</span><span id="__span-103-17"><a id="__codelineno-103-17" name="__codelineno-103-17" href="#__codelineno-103-17"></a> ipv4-default-route &quot;192.168.100.1&quot;
-</span><span id="__span-103-18"><a id="__codelineno-103-18" name="__codelineno-103-18" href="#__codelineno-103-18"></a> ipv6-addrsrc dhcp,autoconf
-</span><span id="__span-103-19"><a id="__codelineno-103-19" name="__codelineno-103-19" href="#__codelineno-103-19"></a>nwamcfg:ncp:Abroad:ncu:e1000g0&gt;
+<div class="language-text highlight"><pre><span></span><code><span id="__span-104-1"><a id="__codelineno-104-1" name="__codelineno-104-1" href="#__codelineno-104-1"></a>nwamcfg:ncp:Abroad&gt; create ncu ip e1000g0
+</span><span id="__span-104-2"><a id="__codelineno-104-2" name="__codelineno-104-2" href="#__codelineno-104-2"></a>Created ncu &#39;e1000g0&#39;. Walking properties ...
+</span><span id="__span-104-3"><a id="__codelineno-104-3" name="__codelineno-104-3" href="#__codelineno-104-3"></a>enabled (true) [true|false]&gt;
+</span><span id="__span-104-4"><a id="__codelineno-104-4" name="__codelineno-104-4" href="#__codelineno-104-4"></a>ip-version (ipv4,ipv6) [ipv4|ipv6]&gt; ipv4
+</span><span id="__span-104-5"><a id="__codelineno-104-5" name="__codelineno-104-5" href="#__codelineno-104-5"></a>ipv4-addrsrc (dhcp) [dhcp|static]&gt; static
+</span><span id="__span-104-6"><a id="__codelineno-104-6" name="__codelineno-104-6" href="#__codelineno-104-6"></a>ipv4-addr&gt; 192.168.100.100
+</span><span id="__span-104-7"><a id="__codelineno-104-7" name="__codelineno-104-7" href="#__codelineno-104-7"></a>ipv4-default-route&gt; 192.168.100.1
+</span><span id="__span-104-8"><a id="__codelineno-104-8" name="__codelineno-104-8" href="#__codelineno-104-8"></a>nwamcfg:ncp:Abroad:ncu:e1000g0&gt; list
+</span><span id="__span-104-9"><a id="__codelineno-104-9" name="__codelineno-104-9" href="#__codelineno-104-9"></a>ncu:e1000g0
+</span><span id="__span-104-10"><a id="__codelineno-104-10" name="__codelineno-104-10" href="#__codelineno-104-10"></a> type interface
+</span><span id="__span-104-11"><a id="__codelineno-104-11" name="__codelineno-104-11" href="#__codelineno-104-11"></a> class ip
+</span><span id="__span-104-12"><a id="__codelineno-104-12" name="__codelineno-104-12" href="#__codelineno-104-12"></a> parent &quot;Abroad&quot;
+</span><span id="__span-104-13"><a id="__codelineno-104-13" name="__codelineno-104-13" href="#__codelineno-104-13"></a> enabled true
+</span><span id="__span-104-14"><a id="__codelineno-104-14" name="__codelineno-104-14" href="#__codelineno-104-14"></a> ip-version ipv4
+</span><span id="__span-104-15"><a id="__codelineno-104-15" name="__codelineno-104-15" href="#__codelineno-104-15"></a> ipv4-addrsrc static
+</span><span id="__span-104-16"><a id="__codelineno-104-16" name="__codelineno-104-16" href="#__codelineno-104-16"></a> ipv4-addr &quot;192.168.100.100&quot;
+</span><span id="__span-104-17"><a id="__codelineno-104-17" name="__codelineno-104-17" href="#__codelineno-104-17"></a> ipv4-default-route &quot;192.168.100.1&quot;
+</span><span id="__span-104-18"><a id="__codelineno-104-18" name="__codelineno-104-18" href="#__codelineno-104-18"></a> ipv6-addrsrc dhcp,autoconf
+</span><span id="__span-104-19"><a id="__codelineno-104-19" name="__codelineno-104-19" href="#__codelineno-104-19"></a>nwamcfg:ncp:Abroad:ncu:e1000g0&gt;
 </span></code></pre></div>
 <p>As you can see, the profile uses a static IP address and, for simplicity reasons, only provides IPv4 networking.
 Again, if you're happy with the results, commit them.</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-104-1"><a id="__codelineno-104-1" name="__codelineno-104-1" href="#__codelineno-104-1"></a>nwamcfg:ncp:Abroad:ncu:e1000g0&gt; commit
-</span><span id="__span-104-2"><a id="__codelineno-104-2" name="__codelineno-104-2" href="#__codelineno-104-2"></a>Committed changes
-</span><span id="__span-104-3"><a id="__codelineno-104-3" name="__codelineno-104-3" href="#__codelineno-104-3"></a>nwamcfg:ncp:Abroad:ncu:e1000g0&gt;
+<div class="language-text highlight"><pre><span></span><code><span id="__span-105-1"><a id="__codelineno-105-1" name="__codelineno-105-1" href="#__codelineno-105-1"></a>nwamcfg:ncp:Abroad:ncu:e1000g0&gt; commit
+</span><span id="__span-105-2"><a id="__codelineno-105-2" name="__codelineno-105-2" href="#__codelineno-105-2"></a>Committed changes
+</span><span id="__span-105-3"><a id="__codelineno-105-3" name="__codelineno-105-3" href="#__codelineno-105-3"></a>nwamcfg:ncp:Abroad:ncu:e1000g0&gt;
 </span></code></pre></div>
 <p>As it stands, now you have defined a pysical and ip layer attached to a network profile:</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-105-1"><a id="__codelineno-105-1" name="__codelineno-105-1" href="#__codelineno-105-1"></a>nwamcfg:ncp:Abroad:ncu:e1000g0&gt; end
-</span><span id="__span-105-2"><a id="__codelineno-105-2" name="__codelineno-105-2" href="#__codelineno-105-2"></a>nwamcfg:ncp:Abroad&gt; list
-</span><span id="__span-105-3"><a id="__codelineno-105-3" name="__codelineno-105-3" href="#__codelineno-105-3"></a>NCUs:
-</span><span id="__span-105-4"><a id="__codelineno-105-4" name="__codelineno-105-4" href="#__codelineno-105-4"></a> phys e1000g0
-</span><span id="__span-105-5"><a id="__codelineno-105-5" name="__codelineno-105-5" href="#__codelineno-105-5"></a> ip e1000g0
-</span><span id="__span-105-6"><a id="__codelineno-105-6" name="__codelineno-105-6" href="#__codelineno-105-6"></a>nwamcfg:ncp:Abroad&gt;exit
+<div class="language-text highlight"><pre><span></span><code><span id="__span-106-1"><a id="__codelineno-106-1" name="__codelineno-106-1" href="#__codelineno-106-1"></a>nwamcfg:ncp:Abroad:ncu:e1000g0&gt; end
+</span><span id="__span-106-2"><a id="__codelineno-106-2" name="__codelineno-106-2" href="#__codelineno-106-2"></a>nwamcfg:ncp:Abroad&gt; list
+</span><span id="__span-106-3"><a id="__codelineno-106-3" name="__codelineno-106-3" href="#__codelineno-106-3"></a>NCUs:
+</span><span id="__span-106-4"><a id="__codelineno-106-4" name="__codelineno-106-4" href="#__codelineno-106-4"></a> phys e1000g0
+</span><span id="__span-106-5"><a id="__codelineno-106-5" name="__codelineno-106-5" href="#__codelineno-106-5"></a> ip e1000g0
+</span><span id="__span-106-6"><a id="__codelineno-106-6" name="__codelineno-106-6" href="#__codelineno-106-6"></a>nwamcfg:ncp:Abroad&gt;exit
 </span></code></pre></div>
 <p>To activate the profile, you use nwamadm.
 First of all, check for the current situation:</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-106-1"><a id="__codelineno-106-1" name="__codelineno-106-1" href="#__codelineno-106-1"></a># nwamadm list
-</span><span id="__span-106-2"><a id="__codelineno-106-2" name="__codelineno-106-2" href="#__codelineno-106-2"></a>TYPE     PROFILE    STATE
-</span><span id="__span-106-3"><a id="__codelineno-106-3" name="__codelineno-106-3" href="#__codelineno-106-3"></a>ncp      Abroad     disabled
-</span><span id="__span-106-4"><a id="__codelineno-106-4" name="__codelineno-106-4" href="#__codelineno-106-4"></a>ncp      Automatic  online
-</span><span id="__span-106-5"><a id="__codelineno-106-5" name="__codelineno-106-5" href="#__codelineno-106-5"></a>ncu:phys e1000g0    online
-</span><span id="__span-106-6"><a id="__codelineno-106-6" name="__codelineno-106-6" href="#__codelineno-106-6"></a>ncu:ip   e1000g0    online
-</span><span id="__span-106-7"><a id="__codelineno-106-7" name="__codelineno-106-7" href="#__codelineno-106-7"></a>loc      Automatic  online
-</span><span id="__span-106-8"><a id="__codelineno-106-8" name="__codelineno-106-8" href="#__codelineno-106-8"></a>loc      NoNet      offline
-</span><span id="__span-106-9"><a id="__codelineno-106-9" name="__codelineno-106-9" href="#__codelineno-106-9"></a>loc      User       disabled
+<div class="language-text highlight"><pre><span></span><code><span id="__span-107-1"><a id="__codelineno-107-1" name="__codelineno-107-1" href="#__codelineno-107-1"></a># nwamadm list
+</span><span id="__span-107-2"><a id="__codelineno-107-2" name="__codelineno-107-2" href="#__codelineno-107-2"></a>TYPE     PROFILE    STATE
+</span><span id="__span-107-3"><a id="__codelineno-107-3" name="__codelineno-107-3" href="#__codelineno-107-3"></a>ncp      Abroad     disabled
+</span><span id="__span-107-4"><a id="__codelineno-107-4" name="__codelineno-107-4" href="#__codelineno-107-4"></a>ncp      Automatic  online
+</span><span id="__span-107-5"><a id="__codelineno-107-5" name="__codelineno-107-5" href="#__codelineno-107-5"></a>ncu:phys e1000g0    online
+</span><span id="__span-107-6"><a id="__codelineno-107-6" name="__codelineno-107-6" href="#__codelineno-107-6"></a>ncu:ip   e1000g0    online
+</span><span id="__span-107-7"><a id="__codelineno-107-7" name="__codelineno-107-7" href="#__codelineno-107-7"></a>loc      Automatic  online
+</span><span id="__span-107-8"><a id="__codelineno-107-8" name="__codelineno-107-8" href="#__codelineno-107-8"></a>loc      NoNet      offline
+</span><span id="__span-107-9"><a id="__codelineno-107-9" name="__codelineno-107-9" href="#__codelineno-107-9"></a>loc      User       disabled
 </span></code></pre></div>
 <p>As you can see, Automatic is the active profile while Abroad is currently disabled.
 We can change that easily, but be aware that you might lock yourself out if you are connected via SSH when changing the profile!</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-107-1"><a id="__codelineno-107-1" name="__codelineno-107-1" href="#__codelineno-107-1"></a># nwamadm enable -p ncp Abroad
-</span><span id="__span-107-2"><a id="__codelineno-107-2" name="__codelineno-107-2" href="#__codelineno-107-2"></a>Enabling ncp &#39;Abroad&#39;
+<div class="language-text highlight"><pre><span></span><code><span id="__span-108-1"><a id="__codelineno-108-1" name="__codelineno-108-1" href="#__codelineno-108-1"></a># nwamadm enable -p ncp Abroad
+</span><span id="__span-108-2"><a id="__codelineno-108-2" name="__codelineno-108-2" href="#__codelineno-108-2"></a>Enabling ncp &#39;Abroad&#39;
 </span></code></pre></div>
 <p>To check if the change has worked, you can use nwam again, and also ifconfig should show that interface is up:</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-108-1"><a id="__codelineno-108-1" name="__codelineno-108-1" href="#__codelineno-108-1"></a># nwamadm list
-</span><span id="__span-108-2"><a id="__codelineno-108-2" name="__codelineno-108-2" href="#__codelineno-108-2"></a>TYPE PROFILE STATE
-</span><span id="__span-108-3"><a id="__codelineno-108-3" name="__codelineno-108-3" href="#__codelineno-108-3"></a>ncp Abroad online
-</span><span id="__span-108-4"><a id="__codelineno-108-4" name="__codelineno-108-4" href="#__codelineno-108-4"></a>ncu:phys e1000g0 online
-</span><span id="__span-108-5"><a id="__codelineno-108-5" name="__codelineno-108-5" href="#__codelineno-108-5"></a>ncu:ip e1000g0 online
-</span><span id="__span-108-6"><a id="__codelineno-108-6" name="__codelineno-108-6" href="#__codelineno-108-6"></a>ncp Automatic disabled
-</span><span id="__span-108-7"><a id="__codelineno-108-7" name="__codelineno-108-7" href="#__codelineno-108-7"></a>loc Automatic online
-</span><span id="__span-108-8"><a id="__codelineno-108-8" name="__codelineno-108-8" href="#__codelineno-108-8"></a>loc NoNet offline
-</span><span id="__span-108-9"><a id="__codelineno-108-9" name="__codelineno-108-9" href="#__codelineno-108-9"></a>loc User disabled
+<div class="language-text highlight"><pre><span></span><code><span id="__span-109-1"><a id="__codelineno-109-1" name="__codelineno-109-1" href="#__codelineno-109-1"></a># nwamadm list
+</span><span id="__span-109-2"><a id="__codelineno-109-2" name="__codelineno-109-2" href="#__codelineno-109-2"></a>TYPE PROFILE STATE
+</span><span id="__span-109-3"><a id="__codelineno-109-3" name="__codelineno-109-3" href="#__codelineno-109-3"></a>ncp Abroad online
+</span><span id="__span-109-4"><a id="__codelineno-109-4" name="__codelineno-109-4" href="#__codelineno-109-4"></a>ncu:phys e1000g0 online
+</span><span id="__span-109-5"><a id="__codelineno-109-5" name="__codelineno-109-5" href="#__codelineno-109-5"></a>ncu:ip e1000g0 online
+</span><span id="__span-109-6"><a id="__codelineno-109-6" name="__codelineno-109-6" href="#__codelineno-109-6"></a>ncp Automatic disabled
+</span><span id="__span-109-7"><a id="__codelineno-109-7" name="__codelineno-109-7" href="#__codelineno-109-7"></a>loc Automatic online
+</span><span id="__span-109-8"><a id="__codelineno-109-8" name="__codelineno-109-8" href="#__codelineno-109-8"></a>loc NoNet offline
+</span><span id="__span-109-9"><a id="__codelineno-109-9" name="__codelineno-109-9" href="#__codelineno-109-9"></a>loc User disabled
 </span></code></pre></div>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-109-1"><a id="__codelineno-109-1" name="__codelineno-109-1" href="#__codelineno-109-1"></a># ifconfig e1000g0
-</span><span id="__span-109-2"><a id="__codelineno-109-2" name="__codelineno-109-2" href="#__codelineno-109-2"></a>e1000g0: flags=1000843&lt;UP,BROADCAST,RUNNING,MULTICAST,IPv4&gt; mtu 1500 index 8
-</span><span id="__span-109-3"><a id="__codelineno-109-3" name="__codelineno-109-3" href="#__codelineno-109-3"></a>inet 192.168.100.100 netmask ffffff00 broadcast 192.168.100.255
-</span><span id="__span-109-4"><a id="__codelineno-109-4" name="__codelineno-109-4" href="#__codelineno-109-4"></a>ether 0:c:29:56:46:73
+<div class="language-text highlight"><pre><span></span><code><span id="__span-110-1"><a id="__codelineno-110-1" name="__codelineno-110-1" href="#__codelineno-110-1"></a># ifconfig e1000g0
+</span><span id="__span-110-2"><a id="__codelineno-110-2" name="__codelineno-110-2" href="#__codelineno-110-2"></a>e1000g0: flags=1000843&lt;UP,BROADCAST,RUNNING,MULTICAST,IPv4&gt; mtu 1500 index 8
+</span><span id="__span-110-3"><a id="__codelineno-110-3" name="__codelineno-110-3" href="#__codelineno-110-3"></a>inet 192.168.100.100 netmask ffffff00 broadcast 192.168.100.255
+</span><span id="__span-110-4"><a id="__codelineno-110-4" name="__codelineno-110-4" href="#__codelineno-110-4"></a>ether 0:c:29:56:46:73
 </span></code></pre></div>
 <p>If you want to revert to default <code>Automatic</code> ncp, use the following command:</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-110-1"><a id="__codelineno-110-1" name="__codelineno-110-1" href="#__codelineno-110-1"></a># nwamadm enable -p ncp Automatic
+<div class="language-text highlight"><pre><span></span><code><span id="__span-111-1"><a id="__codelineno-111-1" name="__codelineno-111-1" href="#__codelineno-111-1"></a># nwamadm enable -p ncp Automatic
 </span></code></pre></div>
 <p>Although it is possible to directly modify profiles using an editor, it is not advisable and will be hardly necessary, anyway.
 One of the coolest features of NWAM tools is that they can be completely scripted.
 All steps above could also be put in one line:</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-111-1"><a id="__codelineno-111-1" name="__codelineno-111-1" href="#__codelineno-111-1"></a># nwamcfg &quot;create ncp Abroad;create ncu phys e1000g0;set activation-mode=manual;set enabled=true;set priority-group=0;set priority-mode=exclusive;end;create ncu ip e1000g0;set enabled=true;set ip-version=ipv4;set ipv4-addrsrc=static;set ipv4-addr=192.168.100.100;set ipv4-default-route=192.168.100.1;commit&quot;
+<div class="language-text highlight"><pre><span></span><code><span id="__span-112-1"><a id="__codelineno-112-1" name="__codelineno-112-1" href="#__codelineno-112-1"></a># nwamcfg &quot;create ncp Abroad;create ncu phys e1000g0;set activation-mode=manual;set enabled=true;set priority-group=0;set priority-mode=exclusive;end;create ncu ip e1000g0;set enabled=true;set ip-version=ipv4;set ipv4-addrsrc=static;set ipv4-addr=192.168.100.100;set ipv4-default-route=192.168.100.1;commit&quot;
 </span></code></pre></div>
 <p>Or, more nicely formatted, commented and stored in a file:</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-112-1"><a id="__codelineno-112-1" name="__codelineno-112-1" href="#__codelineno-112-1"></a>#
-</span><span id="__span-112-2"><a id="__codelineno-112-2" name="__codelineno-112-2" href="#__codelineno-112-2"></a># Profile for use on the road
-</span><span id="__span-112-3"><a id="__codelineno-112-3" name="__codelineno-112-3" href="#__codelineno-112-3"></a>#
-</span><span id="__span-112-4"><a id="__codelineno-112-4" name="__codelineno-112-4" href="#__codelineno-112-4"></a># Created on 13/01/2013 by S. Mueller-Wilken
-</span><span id="__span-112-5"><a id="__codelineno-112-5" name="__codelineno-112-5" href="#__codelineno-112-5"></a>#
-</span><span id="__span-112-6"><a id="__codelineno-112-6" name="__codelineno-112-6" href="#__codelineno-112-6"></a>create ncp Abroad
-</span><span id="__span-112-7"><a id="__codelineno-112-7" name="__codelineno-112-7" href="#__codelineno-112-7"></a>
-</span><span id="__span-112-8"><a id="__codelineno-112-8" name="__codelineno-112-8" href="#__codelineno-112-8"></a># Create physical interface definition for 1st network card
-</span><span id="__span-112-9"><a id="__codelineno-112-9" name="__codelineno-112-9" href="#__codelineno-112-9"></a>create ncu phys e1000g0
-</span><span id="__span-112-10"><a id="__codelineno-112-10" name="__codelineno-112-10" href="#__codelineno-112-10"></a>set activation-mode=manual
-</span><span id="__span-112-11"><a id="__codelineno-112-11" name="__codelineno-112-11" href="#__codelineno-112-11"></a>set enabled=true
-</span><span id="__span-112-12"><a id="__codelineno-112-12" name="__codelineno-112-12" href="#__codelineno-112-12"></a>set priority-group=0
-</span><span id="__span-112-13"><a id="__codelineno-112-13" name="__codelineno-112-13" href="#__codelineno-112-13"></a>set priority-mode=exclusive
-</span><span id="__span-112-14"><a id="__codelineno-112-14" name="__codelineno-112-14" href="#__codelineno-112-14"></a>end
-</span><span id="__span-112-15"><a id="__codelineno-112-15" name="__codelineno-112-15" href="#__codelineno-112-15"></a>
-</span><span id="__span-112-16"><a id="__codelineno-112-16" name="__codelineno-112-16" href="#__codelineno-112-16"></a># Create IP configuration for first network card
-</span><span id="__span-112-17"><a id="__codelineno-112-17" name="__codelineno-112-17" href="#__codelineno-112-17"></a>create ncu ip e1000g0
-</span><span id="__span-112-18"><a id="__codelineno-112-18" name="__codelineno-112-18" href="#__codelineno-112-18"></a>set enabled=true
-</span><span id="__span-112-19"><a id="__codelineno-112-19" name="__codelineno-112-19" href="#__codelineno-112-19"></a>set ip-version=ipv4
-</span><span id="__span-112-20"><a id="__codelineno-112-20" name="__codelineno-112-20" href="#__codelineno-112-20"></a>set ipv4-addrsrc=static
-</span><span id="__span-112-21"><a id="__codelineno-112-21" name="__codelineno-112-21" href="#__codelineno-112-21"></a>set ipv4-addr=192.168.100.100
-</span><span id="__span-112-22"><a id="__codelineno-112-22" name="__codelineno-112-22" href="#__codelineno-112-22"></a>set ipv4-default-route=192.168.100.1
-</span><span id="__span-112-23"><a id="__codelineno-112-23" name="__codelineno-112-23" href="#__codelineno-112-23"></a>
-</span><span id="__span-112-24"><a id="__codelineno-112-24" name="__codelineno-112-24" href="#__codelineno-112-24"></a># Commit the settings
-</span><span id="__span-112-25"><a id="__codelineno-112-25" name="__codelineno-112-25" href="#__codelineno-112-25"></a>commit
+<div class="language-text highlight"><pre><span></span><code><span id="__span-113-1"><a id="__codelineno-113-1" name="__codelineno-113-1" href="#__codelineno-113-1"></a>#
+</span><span id="__span-113-2"><a id="__codelineno-113-2" name="__codelineno-113-2" href="#__codelineno-113-2"></a># Profile for use on the road
+</span><span id="__span-113-3"><a id="__codelineno-113-3" name="__codelineno-113-3" href="#__codelineno-113-3"></a>#
+</span><span id="__span-113-4"><a id="__codelineno-113-4" name="__codelineno-113-4" href="#__codelineno-113-4"></a># Created on 13/01/2013 by S. Mueller-Wilken
+</span><span id="__span-113-5"><a id="__codelineno-113-5" name="__codelineno-113-5" href="#__codelineno-113-5"></a>#
+</span><span id="__span-113-6"><a id="__codelineno-113-6" name="__codelineno-113-6" href="#__codelineno-113-6"></a>create ncp Abroad
+</span><span id="__span-113-7"><a id="__codelineno-113-7" name="__codelineno-113-7" href="#__codelineno-113-7"></a>
+</span><span id="__span-113-8"><a id="__codelineno-113-8" name="__codelineno-113-8" href="#__codelineno-113-8"></a># Create physical interface definition for 1st network card
+</span><span id="__span-113-9"><a id="__codelineno-113-9" name="__codelineno-113-9" href="#__codelineno-113-9"></a>create ncu phys e1000g0
+</span><span id="__span-113-10"><a id="__codelineno-113-10" name="__codelineno-113-10" href="#__codelineno-113-10"></a>set activation-mode=manual
+</span><span id="__span-113-11"><a id="__codelineno-113-11" name="__codelineno-113-11" href="#__codelineno-113-11"></a>set enabled=true
+</span><span id="__span-113-12"><a id="__codelineno-113-12" name="__codelineno-113-12" href="#__codelineno-113-12"></a>set priority-group=0
+</span><span id="__span-113-13"><a id="__codelineno-113-13" name="__codelineno-113-13" href="#__codelineno-113-13"></a>set priority-mode=exclusive
+</span><span id="__span-113-14"><a id="__codelineno-113-14" name="__codelineno-113-14" href="#__codelineno-113-14"></a>end
+</span><span id="__span-113-15"><a id="__codelineno-113-15" name="__codelineno-113-15" href="#__codelineno-113-15"></a>
+</span><span id="__span-113-16"><a id="__codelineno-113-16" name="__codelineno-113-16" href="#__codelineno-113-16"></a># Create IP configuration for first network card
+</span><span id="__span-113-17"><a id="__codelineno-113-17" name="__codelineno-113-17" href="#__codelineno-113-17"></a>create ncu ip e1000g0
+</span><span id="__span-113-18"><a id="__codelineno-113-18" name="__codelineno-113-18" href="#__codelineno-113-18"></a>set enabled=true
+</span><span id="__span-113-19"><a id="__codelineno-113-19" name="__codelineno-113-19" href="#__codelineno-113-19"></a>set ip-version=ipv4
+</span><span id="__span-113-20"><a id="__codelineno-113-20" name="__codelineno-113-20" href="#__codelineno-113-20"></a>set ipv4-addrsrc=static
+</span><span id="__span-113-21"><a id="__codelineno-113-21" name="__codelineno-113-21" href="#__codelineno-113-21"></a>set ipv4-addr=192.168.100.100
+</span><span id="__span-113-22"><a id="__codelineno-113-22" name="__codelineno-113-22" href="#__codelineno-113-22"></a>set ipv4-default-route=192.168.100.1
+</span><span id="__span-113-23"><a id="__codelineno-113-23" name="__codelineno-113-23" href="#__codelineno-113-23"></a>
+</span><span id="__span-113-24"><a id="__codelineno-113-24" name="__codelineno-113-24" href="#__codelineno-113-24"></a># Commit the settings
+</span><span id="__span-113-25"><a id="__codelineno-113-25" name="__codelineno-113-25" href="#__codelineno-113-25"></a>commit
 </span></code></pre></div>
 <p>This file can then be read by nwamcfg:</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-113-1"><a id="__codelineno-113-1" name="__codelineno-113-1" href="#__codelineno-113-1"></a># nwamcfg -f abroad.cfg
-</span><span id="__span-113-2"><a id="__codelineno-113-2" name="__codelineno-113-2" href="#__codelineno-113-2"></a>Configuration read.
+<div class="language-text highlight"><pre><span></span><code><span id="__span-114-1"><a id="__codelineno-114-1" name="__codelineno-114-1" href="#__codelineno-114-1"></a># nwamcfg -f abroad.cfg
+</span><span id="__span-114-2"><a id="__codelineno-114-2" name="__codelineno-114-2" href="#__codelineno-114-2"></a>Configuration read.
 </span></code></pre></div>
 <p>While there is no longer a need to fiddle around in /etc/nwam, the configuration is still completely there, as can be easily verified:</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-114-1"><a id="__codelineno-114-1" name="__codelineno-114-1" href="#__codelineno-114-1"></a># ls /etc/nwam
-</span><span id="__span-114-2"><a id="__codelineno-114-2" name="__codelineno-114-2" href="#__codelineno-114-2"></a>loc loc.conf ncp-Abroad.conf ncp-Automatic.conf
+<div class="language-text highlight"><pre><span></span><code><span id="__span-115-1"><a id="__codelineno-115-1" name="__codelineno-115-1" href="#__codelineno-115-1"></a># ls /etc/nwam
+</span><span id="__span-115-2"><a id="__codelineno-115-2" name="__codelineno-115-2" href="#__codelineno-115-2"></a>loc loc.conf ncp-Abroad.conf ncp-Automatic.conf
 </span></code></pre></div>
 <p>All configuration is placed in readable ASCII files so that configuration from a global zone is possible:</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-115-1"><a id="__codelineno-115-1" name="__codelineno-115-1" href="#__codelineno-115-1"></a># cat /etc/nwam/ncp-Abroad.conf
-</span><span id="__span-115-2"><a id="__codelineno-115-2" name="__codelineno-115-2" href="#__codelineno-115-2"></a>link:e1000g0 type=uint64,0;class=uint64,0;parent=string,Abroad;enabled=boolean,true;activation-mode=uint64,4;priority-group=uint64,0;priority-mode=uint64,0;
-</span><span id="__span-115-3"><a id="__codelineno-115-3" name="__codelineno-115-3" href="#__codelineno-115-3"></a>interface:e1000g0 type=uint64,1;class=uint64,1;parent=string,Abroad;enabled=boolean,true;ipv6-addrsrc=uint64,0,1;ip-version=uint64,4;ipv4-addrsrc=uint64,2;ipv4-default-route=string,192.168.100.1;ipv4-addr=string,192.168.100.100;
+<div class="language-text highlight"><pre><span></span><code><span id="__span-116-1"><a id="__codelineno-116-1" name="__codelineno-116-1" href="#__codelineno-116-1"></a># cat /etc/nwam/ncp-Abroad.conf
+</span><span id="__span-116-2"><a id="__codelineno-116-2" name="__codelineno-116-2" href="#__codelineno-116-2"></a>link:e1000g0 type=uint64,0;class=uint64,0;parent=string,Abroad;enabled=boolean,true;activation-mode=uint64,4;priority-group=uint64,0;priority-mode=uint64,0;
+</span><span id="__span-116-3"><a id="__codelineno-116-3" name="__codelineno-116-3" href="#__codelineno-116-3"></a>interface:e1000g0 type=uint64,1;class=uint64,1;parent=string,Abroad;enabled=boolean,true;ipv6-addrsrc=uint64,0,1;ip-version=uint64,4;ipv4-addrsrc=uint64,2;ipv4-default-route=string,192.168.100.1;ipv4-addr=string,192.168.100.100;
 </span></code></pre></div>
 <h4 id="network-automagic-online-help">Network automagic online help</h4>
 <p>Comprehensive and fully illustrated online help for using NWAM is available by right clicking the NWAM tray icon and selecting <em>Help</em>.
@@ -5836,7 +5953,7 @@ This opens help browser.</p>
 <h4 id="troubleshooting-nwam">Troubleshooting NWAM</h4>
 <p>If NWAM is already configured and fails to connect to a wireless network try restarting the service.</p>
 <p>For example:</p>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-116-1"><a id="__codelineno-116-1" name="__codelineno-116-1" href="#__codelineno-116-1"></a><span class="c1"># svcadm restart nwam</span>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-117-1"><a id="__codelineno-117-1" name="__codelineno-117-1" href="#__codelineno-117-1"></a><span class="c1"># svcadm restart nwam</span>
 </span></code></pre></div>
 <p>Sometimes the location gets set to <em>NoNet</em> and it's nessessary to manually change the location to <em>Automatic</em>.</p>
 <p>When the location setting is configured to <em>Switch Locations Automatically</em>, it's not possible to change the location.
@@ -5865,7 +5982,7 @@ Right click the NWAM tray icon and select <strong><em>Location</em> &gt; <em>Aut
   <small>
     
       Last update:
-      <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-iso_datetime">2025-11-07 19:47:51</span>
+      <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-iso_datetime">2026-12-01 19:23:32</span>
       
         <br>
         Created:
