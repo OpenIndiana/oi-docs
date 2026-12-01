@@ -880,8 +880,7 @@ command.
 |                | another service from running.                  |
 | `v`            | Verbose mode                                   |
 | `z [zone]`     | Display services in `zone`                     |
-| `Z`            | Operate on all zones. Only available in the    |
-|                | zone                                           |
+| `Z`            | Operate on all zones (global zone only).       |
 
 * **service:** to specify a service use the FMRI, an FRMI instance or a FMRI pattern. Obtain a list of service FMRIs via `-o FMRI`.
   * **column:** comma separated column names
