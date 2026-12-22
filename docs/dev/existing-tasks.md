@@ -56,5 +56,3 @@ This page contains some ideas how to enhance OpenIndiana.
 **oi-userland**
 
 * Remove dependencies on Python 2.7
-* Replace perl-524 with perl-530
-* Investigate porting sun-solaris Perl module to more recent perl
