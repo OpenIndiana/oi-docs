@@ -74,7 +74,7 @@ Take some time to look them over for ideas and inspiration for writing new conte
 
 <div class="info" markdown="1">
 !!! info "Documentation Team"
-    This document is likely to change significantly over the course of it's development.
+    This document is likely to change significantly over the course of its development.
 
     * Some topics may be moved to more relevant locations within other documents.
     * As the document grows and matures, it is likely to become necessary to break things up into smaller more manageable pieces.
@@ -122,7 +122,7 @@ Have a look at the following resources for ideas and inspiration for writing new
 
 <div class="info" markdown="1">
 !!! info "Documentation Team"
-    This document is likely to change significantly over the course of it's development.
+    This document is likely to change significantly over the course of its development.
 
     * Some topics may be moved to more relevant locations within other documents.
     * As the document grows and matures, it is likely to become necessary to break things up into smaller more manageable pieces.
@@ -169,7 +169,7 @@ In contrast, Oracle dropped lp completely in the Solaris 11.0 release.
 
 <div class="info" markdown="1">
 !!! info "Documentation Team"
-    This document is likely to change significantly over the course of it's development.
+    This document is likely to change significantly over the course of its development.
 
     * Some topics may be moved to more relevant locations within other documents.
     * As the document grows and matures, it is likely to become necessary to break things up into smaller more manageable pieces.
@@ -260,7 +260,7 @@ Write about Virtualization
 
 <div class="info" markdown="1">
 !!! info "Documentation Team"
-    This document is likely to change significantly over the course of it's development.
+    This document is likely to change significantly over the course of its development.
 
     * Some topics may be moved to more relevant locations within other documents.
     * As the document grows and matures, it is likely to become necessary to break things up into smaller more manageable pieces.
@@ -347,7 +347,7 @@ Also can look at Oracle docs for reference: [https://docs.oracle.com/cd/E26502_0
 
 <div class="info" markdown="1">
 !!! info "Documentation Team"
-    This document is likely to change significantly over the course of it's development.
+    This document is likely to change significantly over the course of its development.
 
     * Some topics may be moved to more relevant locations within other documents.
     * As the document grows and matures, it is likely to become necessary to break things up into smaller more manageable pieces.
@@ -401,7 +401,7 @@ Write some comparison tables
 <div class="info" markdown="1">
 !!! info "Documentation Team"
     The OpenSolaris books are from the 2009.06 release of OpenSolaris.
-    As OpenIndiana has diverged from it's OpenSolaris roots, the relevancy of this documentation has diminished.
+    As OpenIndiana has diverged from its OpenSolaris roots, the relevancy of this documentation has diminished.
     Some of the documentation was obsolete even when it was published.
 
     The primary value of this documentation may be to use it as inspiration for writing new content for the handbook.
